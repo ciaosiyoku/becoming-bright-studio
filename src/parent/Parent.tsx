@@ -14,7 +14,7 @@ import { NO_LOCK } from './pin'
 import { LanguagePicker } from '@/shared/LanguagePicker'
 import { playSound } from '@/shared/sounds'
 import { speak, VOICE_NAMES, VOICE_OPTIONS, useVoicePlan, type VoiceOption } from '@/shared/speak'
-import { AgePicker, ChildForm } from '@/setup/Setup'
+import { BirthPicker, ChildForm } from '@/setup/Setup'
 import { CHECK_OPTIONS, checksOf, passOf } from '@/lesson/session'
 import { ChoosePin, RecoveryDetails } from './PinScreens'
 import { ReportCard } from './ReportCard'
@@ -139,7 +139,7 @@ function ChildrenCard() {
             <b>{c.name || '?'}</b>
             <span className="muted">{T.parent.learnt(SKILLS.filter((s) => c.skills[s.id]?.mastered).length, SKILLS.length)}</span>
             <span className="child-age">
-              {T.parent.age} <AgePicker age={c.age} onAge={(age) => update((s) => updateChild(s, c.id, (x) => ({ ...x, age })))} />
+              {T.parent.age} <BirthPicker born={c.born} onBorn={(born) => update((s) => updateChild(s, c.id, (x) => ({ ...x, born })))} />
             </span>
             {state.children.length > 1 && (
               <button className="secondary" onClick={() => confirm(T.parent.confirmRemove(c.name)) && update((s) => removeChild(s, c.id))}>
@@ -152,8 +152,8 @@ function ChildrenCard() {
       {adding ? (
         <ChildForm
           submit={T.parent.add}
-          onDone={({ name, colour, age }) => {
-            update((s) => addChild(s, newChild(name, colour, undefined, age)))
+          onDone={({ name, colour, born }) => {
+            update((s) => addChild(s, newChild(name, colour, undefined, null, born)))
             setAdding(false)
           }}
         />

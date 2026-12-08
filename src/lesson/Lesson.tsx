@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight, Volume2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { earnedMinutes, subjectState } from '@/app/access'
-import { activeChild, isoDate, updateChild } from '@/app/state'
+import { activeChild, ageOf, isoDate, updateChild } from '@/app/state'
 import { earnedIds, newStickers, type Sticker } from '@/app/stickers'
 import { stickerText } from '@/home/stickerText'
 import { useToday } from '@/shared/useToday'
@@ -246,7 +246,7 @@ function Result({ skill, checks, stickers, onClose, onLesson }: { skill: string;
   const { right, mastered } = resultOf(checks)
   const child = activeChild(state)!
   /** The skills of a subject for the child's age that are not learnt yet, in teaching order. */
-  const toLearn = (subject: Subject) => bySubject(subject).filter((s) => suitsAge(s, child.age) && s.id !== def.id && !child.skills[s.id]?.mastered)
+  const toLearn = (subject: Subject) => bySubject(subject).filter((s) => suitsAge(s, ageOf(child)) && s.id !== def.id && !child.skills[s.id]?.mastered)
   // What comes next (the child may still choose another): the next skill of this subject for the child's age, or
   // one the child skipped; when the subject is done, the first skill to learn in the next open subject.
   const here = toLearn(def.subject)

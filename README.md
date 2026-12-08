@@ -38,8 +38,8 @@ Written down before any code in the [learning contract](docs/LEARNING-CONTRACT.m
 After every answer, the right one turns green and the reason stays on screen until the child taps **Next**, which
 unlocks after a moment. Nothing moves on by itself, so red never means "go faster".
 
-**512 skills for ages 4 to 12, and the child chooses.** A grown-up gives each child an age range (4–5, 6–7, 8–9 or 10–12); the child sees the
-skills for that range, picks a subject, then a skill on that subject's path of
+**512 skills for ages 4 to 12, and the child chooses.** A grown-up picks each child's month and year of birth from two lists; the app works out the age (it moves up by
+itself on the birthday month) and the child sees the skills for that age range (4–5, 6–7, 8–9 or 10–12) and only those, picks a subject, then a skill on that subject's path of
 stepping stones. **Continue** on the Learn tab goes straight back to the skill they were learning. Every subject has **at least 300 different questions per age range** and **16 skills of its own in every age range** (64 per subject, none shared between ranges), in order from easiest to hardest, and no age range asks a question a younger range already asks (tests check all of this).
 
 - **Maths (32):** counting; adding and taking away within 5, 10, 20, 100 and 1000; one more and one less; tens

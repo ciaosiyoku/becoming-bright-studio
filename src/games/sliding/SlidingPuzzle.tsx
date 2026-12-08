@@ -1,6 +1,6 @@
 import { RotateCcw } from 'lucide-react'
 import { useState } from 'react'
-import { activeChild } from '@/app/state'
+import { activeChild, ageOf } from '@/app/state'
 import { useStore } from '@/app/store'
 import { useT } from '@/i18n'
 import { Emoji } from '@/shared/Emoji'
@@ -12,7 +12,7 @@ export function SlidingPuzzle() {
   const t = useT()
   const { state } = useStore()
   // 3 × 3 up to age 7, 4 × 4 from age 8.
-  const first = (activeChild(state)?.age ?? 0) >= 8 ? 4 : 3
+  const first = (ageOf(activeChild(state)) ?? 0) >= 8 ? 4 : 3
   const [n, setN] = useState(first)
   const [board, setBoard] = useState(() => mixedBoard(first))
   const [moves, setMoves] = useState(0)

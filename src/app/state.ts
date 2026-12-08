@@ -49,7 +49,9 @@ export interface Child {
   skills: Record<string, SkillProgress>
   /** Recent misses, newest last (at most MAX_MISSES). */
   misses: Miss[]
-  /** 4 to 12, chosen by a grown-up: the child sees the skills for their age (skills/ages.ts). null: not set yet, every skill. */
+  /** Month and year of birth ("2019-05"), chosen by a grown-up: the age comes from it (ageOf), so it grows by itself. */
+  born?: string | null
+  /** The age chosen before birth months were asked (4 to 12); used only when `born` is missing. null: every skill. */
   age: number | null
   /** Stories listened to the end, and whys whose answer was opened (ids): ticked in the lists. */
   heard: string[]
@@ -122,8 +124,17 @@ export const emptyFamily = (): Family => ({ pin: null, recovery: null, recoveryE
 
 export const emptyState = (): AppState => ({ version: STATE_VERSION, family: emptyFamily(), children: [], activeChild: null, lang: null, lastBackupAt: null, updatedAt: 0 })
 
-export function newChild(name: string, colour: string, id: string = crypto.randomUUID(), age: number | null = null): Child {
-  return { id, name: name.trim(), colour, age, heard: [], whysRead: [], levels: {}, skills: {}, misses: [], current: null, passes: {}, lessons: {}, earnedUsed: {}, usage: {} }
+/** A child's age in whole years today, from their month and year of birth (or the age chosen before). Pure (tested). */
+export function ageOf(child: Pick<Child, 'age' | 'born'> | null | undefined, now: Date = new Date()): number | null {
+  if (!child) return null
+  const m = /^(\d{4})-(\d{2})$/.exec(child.born ?? '')
+  if (!m) return child.age
+  const months = (now.getFullYear() - Number(m[1])) * 12 + (now.getMonth() + 1 - Number(m[2]))
+  return Math.max(0, Math.floor(months / 12))
+}
+
+export function newChild(name: string, colour: string, id: string = crypto.randomUUID(), age: number | null = null, born: string | null = null): Child {
+  return { id, name: name.trim(), colour, age, born, heard: [], whysRead: [], levels: {}, skills: {}, misses: [], current: null, passes: {}, lessons: {}, earnedUsed: {}, usage: {} }
 }
 
 const isObject = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)

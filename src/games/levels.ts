@@ -1,5 +1,5 @@
 import { useStore } from '@/app/store'
-import { activeChild, updateChild } from '@/app/state'
+import { activeChild, ageOf, updateChild } from '@/app/state'
 import { bandOf } from '@/skills/ages'
 
 // Levels for the thinking games: a game starts at the child's age (4–5 → level 1, up to 10–12 → level 4) and goes
@@ -15,7 +15,7 @@ export const startLevel = (age: number | null | undefined): number => (age == nu
 export function useLevel(game: GameId) {
   const { state, update } = useStore()
   const child = activeChild(state)
-  const level = child?.levels?.[game] ?? startLevel(child?.age)
+  const level = child?.levels?.[game] ?? startLevel(ageOf(child))
   const setLevel = (n: number) => {
     if (!child) return
     const next = Math.max(1, Math.min(MAX_LEVEL, n))

@@ -1,6 +1,6 @@
 import { suitsAge } from '@/skills/ages'
 import type { SkillMeta, Subject } from '@/skills/types'
-import { type Child, isPerfect } from './state'
+import { ageOf, type Child, isPerfect } from './state'
 import { streaks } from './streak'
 
 // Stickers: 100 milestones in learning, each with its own picture, worked out from the child's progress (nothing
@@ -118,7 +118,7 @@ export function earned(sticker: Sticker, child: Child, skills: SkillMeta[], toda
       return perfectSkills.some((s) => s.subject === r.subject)
     case 'allOf': {
       // Every skill of the subject for the child's age (every skill before an age is set).
-      const forAge = skills.filter((s) => s.subject === r.subject && suitsAge(s, child.age))
+      const forAge = skills.filter((s) => s.subject === r.subject && suitsAge(s, ageOf(child)))
       return forAge.length > 0 && forAge.every((s) => child.skills[s.id]?.mastered)
     }
   }

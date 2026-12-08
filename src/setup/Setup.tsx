@@ -1,8 +1,7 @@
 import { useState } from 'react'
-import { addChild, COLOURS, newChild } from '@/app/state'
-import { AGE_BANDS, bandLabel, bandOf, firstAge } from '@/skills/ages'
+import { addChild, ageOf, COLOURS, newChild } from '@/app/state'
 import { useStore } from '@/app/store'
-import { useT } from '@/i18n'
+import { useLang, useT } from '@/i18n'
 import type { PinHash } from '@/parent/pin'
 import { ChoosePin, RecoveryDetails } from '@/parent/PinScreens'
 import { LanguagePicker } from '@/shared/LanguagePicker'
@@ -37,7 +36,7 @@ export function Setup() {
     <main className="setup">
       <RecoveryDetails
         onDone={(recoveryEmail, secretWord) => {
-          const c = newChild(child.name, child.colour, undefined, child.age)
+          const c = newChild(child.name, child.colour, undefined, null, child.born)
           update((s) => addChild({ ...s, family: { ...s.family, ...pins, recoveryEmail, secretWord } }, c))
         }}
       />
@@ -63,14 +62,15 @@ export function NeedPin() {
 export interface ChildInfo {
   name: string
   colour: string
-  age: number | null
+  /** Month and year of birth, "2019-05". */
+  born: string | null
 }
 
 /** A child's first name, age and colour (setup, and adding a child on the grown-ups' screen). */
 export function ChildForm({ submit, onDone }: { submit: string; onDone: (child: ChildInfo) => void }) {
   const T = useT()
   const [name, setName] = useState('')
-  const [age, setAge] = useState<number | null>(null)
+  const [born, setBorn] = useState<string | null>(null)
   const [colour, setColour] = useState<string>(COLOURS[0])
   return (
     <div className="child-form">
@@ -81,7 +81,7 @@ export function ChildForm({ submit, onDone }: { submit: string; onDone: (child: 
       </label>
       <div className="field">
         <span>{T.setup.age}</span>
-        <AgePicker age={age} onAge={setAge} />
+        <BirthPicker born={born} onBorn={setBorn} />
       </div>
       <div className="field">
         <span>{T.setup.colour}</span>
@@ -91,24 +91,55 @@ export function ChildForm({ submit, onDone }: { submit: string; onDone: (child: 
           ))}
         </div>
       </div>
-      <button className="big" disabled={age === null} onClick={() => onDone({ name, colour, age })}>
+      <button className="big" disabled={born === null} onClick={() => onDone({ name, colour, born })}>
         {submit}
       </button>
     </div>
   )
 }
 
-/** The child's age range (4–5, 6–7, 8–9 or 10–12): it decides which skills and stories they see. Ages in one range
- * see the same skills, so they are one choice; the range's youngest age is saved. */
-export function AgePicker({ age, onAge }: { age: number | null; onAge: (age: number) => void }) {
-  const chosen = age == null ? null : bandOf(age)
+/** Youngest and oldest ages offered (the skills are for 4 to 12; a little room either side). */
+const YOUNGEST = 3
+const OLDEST = 13
+
+/**
+ * The child's month and year of birth, as two lists: the age is worked out from it and grows by itself (state.ts:
+ * ageOf), and it decides which skills and stories they see. Calls onBorn ("2019-05") once both are chosen.
+ */
+export function BirthPicker({ born, onBorn }: { born: string | null | undefined; onBorn: (born: string) => void }) {
+  const T = useT()
+  const lang = useLang()
+  const [year, setYear] = useState(born?.slice(0, 4) ?? '')
+  const [month, setMonth] = useState(born?.slice(5, 7) ?? '')
+  const now = new Date()
+  const years = Array.from({ length: OLDEST - YOUNGEST + 1 }, (_, i) => String(now.getFullYear() - YOUNGEST - i))
+  const monthName = new Intl.DateTimeFormat(lang, { month: 'long' })
+  const months = Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1).padStart(2, '0'), name: monthName.format(new Date(2020, i, 15)) }))
+  const choose = (y: string, m: string) => {
+    setYear(y)
+    setMonth(m)
+    if (y && m) onBorn(`${y}-${m}`)
+  }
+  const age = year && month ? ageOf({ born: `${year}-${month}`, age: null }, now) : null
   return (
-    <div className="ages" role="radiogroup">
-      {AGE_BANDS.map((band) => (
-        <button key={band} role="radio" aria-checked={band === chosen} className={band === chosen ? '' : 'secondary'} onClick={() => onAge(firstAge(band))}>
-          {bandLabel(band)}
-        </button>
-      ))}
-    </div>
+    <span className="birth">
+      <select value={month} onChange={(e) => choose(year, e.target.value)} aria-label={T.setup.month}>
+        <option value="">{T.setup.month}</option>
+        {months.map((m) => (
+          <option key={m.value} value={m.value}>
+            {m.name}
+          </option>
+        ))}
+      </select>
+      <select value={year} onChange={(e) => choose(e.target.value, month)} aria-label={T.setup.year}>
+        <option value="">{T.setup.year}</option>
+        {years.map((y) => (
+          <option key={y} value={y}>
+            {y}
+          </option>
+        ))}
+      </select>
+      {age !== null && <span className="muted">{T.setup.ageNow(age)}</span>}
+    </span>
   )
 }

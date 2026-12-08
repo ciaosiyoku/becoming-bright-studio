@@ -1,6 +1,6 @@
 import { ArrowLeft, BookOpen, Check, ChevronLeft, ChevronRight, Pause, Play, SkipBack, SkipForward } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
-import { activeChild, updateChild, withId } from '@/app/state'
+import { activeChild, ageOf, updateChild, withId } from '@/app/state'
 import { useStore } from '@/app/store'
 import { useLang, useT } from '@/i18n'
 import { AGE_BANDS, type AgeBand, bandOf } from '@/skills/ages'
@@ -34,7 +34,10 @@ export function Stories() {
   const { state, update } = useStore()
   const child = activeChild(state)
   const heard = new Set(child?.heard ?? [])
-  const [band, setBand] = useState<AgeBand>(child?.age ? bandOf(child.age) : '6-7')
+  const [band, setBand] = useState<AgeBand>(() => {
+    const age = ageOf(child)
+    return age ? bandOf(age) : '6-7'
+  })
   const p = useAudio((id) => child && update((s) => updateChild(s, child.id, (c) => ({ ...c, heard: withId(c.heard, id) }))))
   // The languages this age range has stories in; the app language first chosen when there are some in it.
   const langs = STORY_LANGS.filter((l) => STORIES.some((c) => c.band === band && c.lang === l))

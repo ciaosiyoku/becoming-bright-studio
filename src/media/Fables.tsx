@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowRight, Check, Pause, Play, RotateCcw, SkipBack, SkipForward } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
-import { activeChild, updateChild, withId } from '@/app/state'
+import { activeChild, ageOf, updateChild, withId } from '@/app/state'
 import { useStore } from '@/app/store'
 import { useLang, useT } from '@/i18n'
 import { AGE_BANDS, type AgeBand, bandOf } from '@/skills/ages'
@@ -22,7 +22,10 @@ export function Fables() {
   const { state } = useStore()
   const child = activeChild(state)
   const heard = new Set(child?.heard ?? [])
-  const [band, setBand] = useState<AgeBand>(child?.age ? bandOf(child.age) : '6-7')
+  const [band, setBand] = useState<AgeBand>(() => {
+    const age = ageOf(child)
+    return age ? bandOf(age) : '6-7'
+  })
   const [open, setOpen] = useState<number | null>(null)
   const list = FABLES[band]
   if (open !== null && list[open]) return <FableCard key={list[open].id} fable={list[open]} onBack={() => setOpen(null)} onNext={() => setOpen((open + 1) % list.length)} />

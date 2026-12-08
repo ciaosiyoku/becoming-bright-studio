@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { activeChild, addChild, emptyState, newChild, removeChild, updateChild, voiceOf, withDefaults, type Family } from './state'
+import { activeChild, addChild, ageOf, emptyState, newChild, removeChild, updateChild, voiceOf, withDefaults, type Family } from './state'
 
 describe('children', () => {
   const two = () => addChild(addChild(emptyState(), newChild('Ada', '#111', 'a')), newChild('Ben', '#222', 'b'))
@@ -43,5 +43,19 @@ describe('the reading voice', () => {
     expect(voiceOf('female')).toBe('female')
     expect(voiceOf(undefined)).toBe('female')
     expect(withDefaults({ ...emptyState(), family: { ...emptyState().family, voice: 'male-1' } }).family.voice).toBe('male')
+  })
+})
+
+describe('ageOf', () => {
+  const on = new Date(2026, 11, 8) // 8 December 2026
+  it('counts whole years from the month and year of birth', () => {
+    expect(ageOf({ born: '2019-12', age: null }, on)).toBe(7)
+    expect(ageOf({ born: '2020-01', age: null }, on)).toBe(6)
+    expect(ageOf({ born: '2020-12', age: null }, on)).toBe(6)
+  })
+  it('falls back to the age chosen before, or null', () => {
+    expect(ageOf({ age: 8 }, on)).toBe(8)
+    expect(ageOf({ born: null, age: null }, on)).toBe(null)
+    expect(ageOf(null, on)).toBe(null)
   })
 })
