@@ -123,7 +123,8 @@ export function exampleItem(def: SkillDef, lang: Lang = 'en'): Item | null {
 export function teachCard(def: SkillDef, lang: Lang = 'en'): Pick<Item, 'visual' | 'line' | 'values'> {
   if (!isCalc(def.kind)) return { ...TEACH[def.kind](def), values: def.example }
   // A built skill's card is its question made from the fixed example, with the answer filled in.
-  const { visual, line } = BUILT[def.kind].build(def, def.example, seeded(1), lang)
+  // A question without a picture (a Primer word with no picture of its own) shows the skill's picture on its card.
+  const { visual = { kind: 'picture', emoji: def.emoji }, line } = BUILT[def.kind].build(def, def.example, seeded(1), lang)
   return { visual: solved(visual, def.example.answer), line, values: def.example }
 }
 

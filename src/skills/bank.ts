@@ -7,7 +7,8 @@ import type { SkillDef } from './types'
 // language it is taught in (params.bank), the same questions in the same order in each, so one picked question
 // can be shown in any of them. A question is [question, right answer, wrong answer, wrong answer, reason], with an
 // optional picture (params.emojis, same order). The wrong answers are written by hand, so there is exactly one
-// right answer (content.test.ts checks this in every language).
+// right answer (content.test.ts checks this in every language). An empty picture name: no picture for that question
+// (the Primer shows a picture only where it is of the very word asked about).
 //
 // The words are made per language when picked ({q_en}, {q_fr} …): each language's prompt is "{q_<lang>}" and its
 // reason "{why_<lang>}", so the usual sentence filling (itemWords) works unchanged.

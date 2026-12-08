@@ -6,7 +6,6 @@ import json
 import os
 
 OUT = 'src/skills'
-GENERIC = 'letters'
 skills = []
 
 
@@ -14,7 +13,8 @@ def skill(id, order, title, teach, qs, emoji, prompt='{q_en}', say=None):
     band = '4-5' if order <= 16 else '6-7'
     stage = (order - 1) // 8
     bank = [[q, a, w1, w2, why] for q, a, w1, w2, why, _ in qs]
-    emojis = [e or emoji for *_, e in qs]
+    # A picture only where it shows the very word the question is about; otherwise none.
+    emojis = [e or '' for *_, e in qs]
     q0 = bank[0]
     text = {'title': title, 'teach': teach, 'prompt': prompt, 'reason': '{why_en}'}
     if say:
@@ -30,18 +30,18 @@ def spell(w):
 
 LISTEN = 'Listen, then tap the word you hear.'
 SPELL = 'Listen. Which is the right spelling?'
-PIC = {'bat': 'animal-bat', 'van': 'minibus', 'map': 'map', 'fog': 'fog', 'fox': 'animal-fox', 'bus': 'bus', 'sun': 'sun',
+PIC = {'bat': 'animal-bat', 'map': 'map', 'fog': 'fog', 'fox': 'animal-fox', 'bus': 'bus', 'sun': 'sun',
        'clock': 'clock', 'sled': 'sled', 'frog': 'animal-frog', 'crab': 'animal-crab', 'snail': 'animal-snail', 'snow': 'snow',
        'rain': 'rain', 'star': 'star', 'horse': 'animal-horse', 'shark': 'animal-shark', 'girl': 'girl', 'storm': 'storm',
-       'gift': 'gift', 'box': 'gift', 'bell': 'bell', 'moon': 'moon', 'house': 'house', 'cake': 'cake', 'king': 'medal'}
+       'gift': 'gift', 'bell': 'bell', 'moon': 'moon', 'house': 'house', 'cake': 'cake'}
 
 # A word for each letter, with a picture where we have one.
 LW = {'a': ('apple', 'fruit-apple'), 'b': ('bus', 'bus'), 'c': ('cake', 'cake'), 'd': ('deer', 'deer'), 'e': ('elephant', 'animal-elephant'),
-      'f': ('frog', 'animal-frog'), 'g': ('grapes', 'fruit-grapes'), 'h': ('house', 'house'), 'i': ('insect', 'animal-lady-beetle'),
-      'j': ('jam', GENERIC), 'k': ('key', 'key'), 'l': ('lion', 'animal-lion'), 'm': ('mango', 'fruit-mango'), 'n': ('nest', GENERIC),
-      'o': ('octopus', 'animal-octopus'), 'p': ('parrot', 'animal-parrot'), 'q': ('queen', GENERIC), 'r': ('rabbit', 'animal-rabbit'),
-      's': ('sun', 'sun'), 't': ('tiger', 'animal-tiger'), 'u': ('umbrella', 'umbrella'), 'v': ('van', 'minibus'),
-      'w': ('watermelon', 'fruit-watermelon'), 'x': ('box', 'gift'), 'y': ('yam', GENERIC), 'z': ('zebra', 'animal-zebra')}
+      'f': ('frog', 'animal-frog'), 'g': ('grapes', 'fruit-grapes'), 'h': ('house', 'house'), 'i': ('insect', None),
+      'j': ('jam', None), 'k': ('key', 'key'), 'l': ('lion', 'animal-lion'), 'm': ('mango', 'fruit-mango'), 'n': ('nest', None),
+      'o': ('octopus', 'animal-octopus'), 'p': ('parrot', 'animal-parrot'), 'q': ('queen', None), 'r': ('rabbit', 'animal-rabbit'),
+      's': ('sun', 'sun'), 't': ('tiger', 'animal-tiger'), 'u': ('umbrella', 'umbrella'), 'v': ('van', None),
+      'w': ('watermelon', 'fruit-watermelon'), 'x': ('box', None), 'y': ('yam', None), 'z': ('zebra', 'animal-zebra')}
 # Letters that look alike, for the wrong answers.
 BIG = dict(A='HV', B='DP', C='GO', D='BO', E='FB', F='EP', G='CQ', H='AN', I='LT', J='LU', K='XR', L='IJ', M='NW', N='MH', O='QC',
            P='RB', Q='OG', R='PK', S='ZC', T='IF', U='VJ', V='UY', W='MV', X='KY', Y='VX', Z='SN')
@@ -67,10 +67,10 @@ skill('pr-big-small', 3, 'Big and small letters together', 'Each small letter ha
         f'Small {x} and big {x.upper()} are the same letter, as in {LW[x][0]}.', LW[x][1]) for x in L], 'books')
 skill('pr-letter-after', 4, 'Which letter comes next?', 'Say the alphabet slowly: a, b, c, d. The letter after c is d.',
       [(f'Which letter comes after {L[i]}?', L[i + 1], L[i - 1] if i else L[i + 2], L[i + 3] if i < 23 else L[i - 2],
-        f'{L[i]}, {L[i + 1]}: {L[i + 1]} comes straight after {L[i]}.', GENERIC) for i in range(25)], 'scroll')
+        f'{L[i]}, {L[i + 1]}: {L[i + 1]} comes straight after {L[i]}.', None) for i in range(25)], 'scroll')
 skill('pr-letter-before', 5, 'Which letter comes before?', 'Say the alphabet slowly: a, b, c, d. The letter before d is c.',
       [(f'Which letter comes before {L[i]}?', L[i - 1], L[i + 1] if i < 25 else L[i - 3], L[i - 2] if i > 1 else L[i + 2],
-        f'{L[i - 1]}, {L[i]}: {L[i - 1]} comes just before {L[i]}.', GENERIC) for i in range(1, 26)], 'calendar')
+        f'{L[i - 1]}, {L[i]}: {L[i - 1]} comes just before {L[i]}.', None) for i in range(1, 26)], 'calendar')
 
 START = {'a': 'ant apple arm', 'b': 'ball bus bed', 'c': 'cat cake cup', 'd': 'dog deer drum', 'e': 'egg elephant end', 'f': 'fish frog fan',
          'g': 'goat grapes gate', 'h': 'hen house hat', 'i': 'ink insect igloo', 'j': 'jug jam jump', 'k': 'kite key king', 'l': 'leg lion lamp',
@@ -99,7 +99,7 @@ TWO = [('at', 'an it'), ('an', 'at in'), ('am', 'an as'), ('as', 'is at'), ('in'
        ('on', 'in no'), ('of', 'on if'), ('up', 'us at'), ('us', 'up as'), ('we', 'me he'), ('he', 'we be'), ('me', 'my we'), ('be', 'he by'),
        ('go', 'so no'), ('no', 'on so'), ('so', 'go to'), ('to', 'do go'), ('do', 'to no'), ('my', 'me by'), ('by', 'my be'), ('ox', 'on of')]
 skill('pr-two-letter-words', 7, 'Two-letter words', 'Small words have just two sounds. Put them together: a-t says at, u-p says up.',
-      [(f'Find the word {w}.', w, d.split()[0], d.split()[1], f'{spell(w)} says {w}.', GENERIC) for w, d in TWO], 'letters', LISTEN, '{q_en}')
+      [(f'Find the word {w}.', w, d.split()[0], d.split()[1], f'{spell(w)} says {w}.', None) for w, d in TWO], 'letters', LISTEN, '{q_en}')
 
 
 def find_words(rows):
@@ -165,23 +165,23 @@ skill('pr-key-words', 15, 'Words we read a lot', 'Some words come again and agai
 
 SENT = [('The cat is on the mat. Where is the cat?', 'on the mat', 'in the box', 'under the bed', None),
         ('Ada has a red hat. What colour is her hat?', 'red', 'blue', 'green', None),
-        ('The dog is in the box. Where is the dog?', 'in the box', 'on the bed', 'by the tree', 'gift'),
+        ('The dog is in the box. Where is the dog?', 'in the box', 'on the bed', 'by the tree', None),
         ('Tunde has six eggs. How many eggs has he got?', 'six', 'two', 'ten', None),
         ('The sun is hot. What is hot?', 'the sun', 'the moon', 'the rain', 'sun'),
         ('Mum got a big fish. What did Mum get?', 'a fish', 'a hen', 'a cup', None),
-        ('The hen sat on the nest. What sat on the nest?', 'the hen', 'the cat', 'the goat', 'chick'),
-        ('Musa can run fast. What can Musa do?', 'run fast', 'swim', 'sing', 'footprints'),
+        ('The hen sat on the nest. What sat on the nest?', 'the hen', 'the cat', 'the goat', None),
+        ('Musa can run fast. What can Musa do?', 'run fast', 'swim', 'sing', None),
         ('The bus is red. What is red?', 'the bus', 'the cup', 'the door', 'bus'),
         ('Bisi has a pet goat. What pet does Bisi have?', 'a goat', 'a dog', 'a cat', None),
-        ('The pot is on the fire. Where is the pot?', 'on the fire', 'in the bag', 'on the bed', 'fire'),
+        ('The pot is on the fire. Where is the pot?', 'on the fire', 'in the bag', 'on the bed', None),
         ('Kemi has a cup of milk. What is in the cup?', 'milk', 'tea', 'juice', None),
         ('The bag is under the bed. Where is the bag?', 'under the bed', 'on the bed', 'in the bus', 'backpack'),
         ('Dad sat on a mat. Who sat on the mat?', 'Dad', 'Mum', 'Ada', None),
-        ('Emeka put his pen in his bag. Where is the pen?', 'in his bag', 'on the desk', 'in the pot', 'backpack'),
-        ('The rat ran to the hut. Where did the rat run?', 'to the hut', 'to the tree', 'to the bus', 'animal-mouse'),
+        ('Emeka put his pen in his bag. Where is the pen?', 'in his bag', 'on the desk', 'in the pot', None),
+        ('The rat ran to the hut. Where did the rat run?', 'to the hut', 'to the tree', 'to the bus', None),
         ('Ngozi has ten yams. How many yams has she got?', 'ten', 'six', 'five', None),
         ('The fan is on. Is the fan on or off?', 'on', 'off', 'gone', None),
-        ('Chidi fed the hen. What did Chidi feed?', 'the hen', 'the dog', 'the fish', 'chick'),
+        ('Chidi fed the hen. What did Chidi feed?', 'the hen', 'the dog', 'the fish', None),
         ('It is wet. The rain is falling. What is falling?', 'the rain', 'the sun', 'the leaves', 'rain')]
 skill('pr-read-sentences', 16, 'Read a little sentence', 'Read the sentence, then answer. The answer is in the sentence.',
       [(q, a, w1, w2, f'The sentence says: “{q.rsplit(". ", 1)[0]}.”', e) for q, a, w1, w2, e in SENT], 'openbook')
@@ -240,7 +240,7 @@ SYL = [('banana', 'ba, na, na', 'fruit-banana'), ('sun', 'sun', 'sun'), ('school
        ('window', 'win, dow', None), ('rabbit', 'rab, bit', 'animal-rabbit'), ('market', 'mar, ket', None),
        ('elephant', 'el, e, phant', 'animal-elephant'), ('umbrella', 'um, brel, la', 'umbrella'), ('tomato', 'to, ma, to', None),
        ('computer', 'com, pu, ter', 'computer'), ('butterfly', 'but, ter, fly', 'animal-butterfly'),
-       ('watermelon', 'wa, ter, mel, on', 'fruit-watermelon'), ('caterpillar', 'cat, er, pil, lar', None), ('Nigeria', 'Ni, ge, ri, a', 'map'),
+       ('watermelon', 'wa, ter, mel, on', 'fruit-watermelon'), ('caterpillar', 'cat, er, pil, lar', None), ('Nigeria', 'Ni, ge, ri, a', None),
        ('alligator', 'al, li, ga, tor', None)]
 
 
@@ -267,7 +267,7 @@ NUM = [(1, 'one', 'won', 'own'), (2, 'two', 'too', 'tow'), (3, 'three', 'tree', 
        (17, 'seventeen', 'seventy', 'seventen'), (18, 'eighteen', 'eighty', 'eightteen'), (19, 'nineteen', 'ninety', 'nineten'),
        (20, 'twenty', 'twelve', 'twenti')]
 skill('pr-number-words', 27, 'Spell the numbers one to twenty', 'Numbers have words too: 3 is three, 13 is thirteen, 20 is twenty.',
-      [(f'How do you write {n} in words?', w, a, b, f'{n} is written {w}.', 'abacus') for n, w, a, b in NUM], 'abacus')
+      [(f'How do you write {n} in words?', w, a, b, f'{n} is written {w}.', None) for n, w, a, b in NUM], 'abacus')
 SENTS = ['Ada can read a book.', 'Tunde is my friend.', 'We go to school on Monday.', 'I like jollof rice.', 'The bus is full.', 'Musa has a new ball.',
          'My mum sells fruit at the market.', 'It is very hot today.', 'Kemi and I play ludo.', 'The goat ate the grass.', 'Lagos is a big city.',
          'Chidi lives in Enugu.', 'We eat yam on Sunday.', 'I can see the moon.', 'Bisi drew a red fish.', 'The rain fell all night.',
@@ -291,7 +291,7 @@ def wrong_sentences(s):
 
 skill('pr-capital-full-stop', 28, 'Capital letters and full stops',
       'A sentence starts with a capital letter and ends with a full stop. Names and the word I have capital letters too.',
-      [('Which sentence is written correctly?', s, *wrong_sentences(s), 'memo') for s in SENTS], 'memo')
+      [('Which sentence is written correctly?', s, *wrong_sentences(s), None) for s in SENTS], 'memo')
 SILENT = [('knee', 'k', 'n', 'e'), ('knot', 'k', 'n', 't'), ('knife', 'k', 'n', 'f'), ('knock', 'k', 'n', 'o'), ('lamb', 'b', 'l', 'm'),
           ('thumb', 'b', 'm', 'u'), ('comb', 'b', 'c', 'm'), ('climb', 'b', 'c', 'm'), ('write', 'w', 'r', 't'), ('wrist', 'w', 'r', 's'),
           ('wrong', 'w', 'r', 'o'), ('wrap', 'w', 'r', 'p'), ('sign', 'g', 's', 'n'), ('ghost', 'h', 'g', 's'), ('castle', 't', 'c', 's'),
@@ -321,7 +321,7 @@ PASSAGES = [
     ('The farmer grows cassava and maize. He sells them at the market. What does the farmer grow?', 'cassava and maize', 'rice and beans', 'yams and pepper', 'The farmer grows cassava and maize.'),
     ('Seun has a little sister. Her name is Dami. Dami is two years old. How old is Dami?', 'two', 'four', 'ten', 'Dami is two years old.')]
 skill('pr-read-answer', 30, 'Read and answer', 'Read all of it, then read the question. Find the sentence that answers it.',
-      [(q, a, w1, w2, f'It says: “{s}”', 'openbook') for q, a, w1, w2, s in PASSAGES], 'openbook')
+      [(q, a, w1, w2, f'It says: “{s}”', None) for q, a, w1, w2, s in PASSAGES], 'openbook')
 RHYME = [('cake', 'lake', 'cook', 'cape'), ('night', 'light', 'nine', 'nest'), ('book', 'look', 'boat', 'bank'), ('star', 'car', 'stop', 'stir'),
          ('ring', 'king', 'rang', 'rug'), ('bell', 'shell', 'ball', 'belt'), ('coat', 'goat', 'cat', 'cot'), ('rain', 'train', 'ran', 'rail'),
          ('fish', 'dish', 'fist', 'fig'), ('moon', 'spoon', 'mean', 'mood'), ('hat', 'mat', 'hot', 'hit'), ('pen', 'hen', 'pin', 'pan'),
@@ -352,7 +352,7 @@ STORY = [
     ('The teacher said, “Bring a leaf to school tomorrow.” Chidi picked a big green leaf from the mango tree. Where did Chidi get his leaf?', 'from the mango tree', 'from the market', 'from his teacher', 'He picked it from the mango tree.'),
     ('Kemi’s pencil broke in the test. Her friend lent her one. After the test, Kemi gave it back and said thank you. What did Kemi do after the test?', 'She gave the pencil back.', 'She kept the pencil.', 'She broke the pencil.', 'Kemi gave it back and said thank you.')]
 skill('pr-read-think', 32, 'Read and think', 'Read the whole story. Some answers are written in it; for others, think about why things happened.',
-      [(q, a, w1, w2, w, 'books') for q, a, w1, w2, w in STORY], 'books')
+      [(q, a, w1, w2, w, None) for q, a, w1, w2, w in STORY], 'books')
 
 assert len(skills) == 32
 for s in skills:
