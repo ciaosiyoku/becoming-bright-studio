@@ -47,6 +47,14 @@ export const skillText = (def: SkillMeta, lang: Lang): SkillText => def.text[ski
 /** Fills {placeholders} from a question's values. Pure (tested). */
 export const fill = (template: string, values: Record<string, number | string>) => template.replace(/\{(\w+)\}/g, (all, k: string) => (k in values ? String(values[k]) : all))
 
+/** Fills a sentence: a value that starts a sentence ("{a} holds the most.") starts with a capital. Pure (tested). */
+export const fillSentences = (template: string, values: Record<string, number | string>) =>
+  template.replace(/\{(\w+)\}/g, (all, k: string, at: number) => {
+    if (!(k in values)) return all
+    const v = String(values[k])
+    return at === 0 || /[.!?]\s+$/.test(template.slice(0, at)) ? v.charAt(0).toUpperCase() + v.slice(1) : v
+  })
+
 /** The question, the reason and the teach sentence of an item, ready to show and read aloud. */
 export function itemWords(def: SkillMeta, item: Pick<Item, 'values'>, lang: Lang) {
   const t = skillText(def, lang)
@@ -55,5 +63,5 @@ export function itemWords(def: SkillMeta, item: Pick<Item, 'values'>, lang: Lang
   const prompt = t.prompts?.[rule] ?? t.prompt
   // A reason can start with the word itself ("cake and snake …"): it still starts with a capital, as a sentence.
   const sentence = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
-  return { prompt: fill(prompt, item.values), say: fill(t.say ?? prompt, item.values), reason: sentence(fill(reason, item.values)), teach: fill(t.teach, item.values) }
+  return { prompt: fillSentences(prompt, item.values), say: fillSentences(t.say ?? prompt, item.values), reason: sentence(fillSentences(reason, item.values)), teach: fillSentences(t.teach, item.values) }
 }

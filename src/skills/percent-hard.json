@@ -33,7 +33,7 @@
     },
     "de": {
       "title": "Schwierigere Prozente",
-      "teach": "Rechne zuerst 10 % aus und nutze das. 10 % von 60 sind 6, also sind 15 % von 60 6 × 15 ÷ 10 = 9.",
+      "teach": "Rechne zuerst 10 % aus und nutze das. 10 % von 60 sind 6, also sind 15 % von 60 gleich 6 × 15 ÷ 10 = 9.",
       "prompt": "Was sind {p} % von {n}?",
       "reason": "10 % von {n} sind {tenth}, also sind {p} % {tenth} × {p} ÷ 10 = {answer}."
     },

@@ -119,13 +119,17 @@ function Steps({ index, total, checks, label }: { index: number; total: number; 
   )
 }
 
+/** The French lessons are taught in English: their French words are read by a French voice (speak.ts). */
+const secondLanguage = (def: { subject: string }): Lang | undefined => (def.subject === 'french' ? 'fr' : undefined)
+
 /** The teach card: one picture or number line, one sentence, read aloud. */
 function TeachCard({ def, lang, onReady }: { def: SkillDef; lang: Lang; onReady: () => void }) {
   const T = useT()
   const card = teachCard(def, lang)
   const sentence = itemWords(def, card, lang).teach
   const canSpeak = useCanSpeak(lang)
-  useEffect(() => speak(sentence, lang), [sentence, lang])
+  const other = secondLanguage(def)
+  useEffect(() => speak(sentence, lang, other), [sentence, lang, other])
   return (
     <section className="card lesson-card teach">
       <Sunny mood="happy" size={110} className="sunny-teach" />
@@ -135,7 +139,7 @@ function TeachCard({ def, lang, onReady }: { def: SkillDef; lang: Lang; onReady:
       <p className="teach-sentence">{sentence}</p>
       <div className="row center">
         {canSpeak && (
-          <button className="secondary" onClick={() => speak(sentence, lang)}>
+          <button className="secondary" onClick={() => speak(sentence, lang, other)}>
             <Volume2 /> {T.lesson.hear}
           </button>
         )}
@@ -170,7 +174,8 @@ function Question({ skill, item, lang, isCheck, onAnswered, onNext }: { skill: s
   const [picked, setPicked] = useState<number | null>(null)
   const [all, setAll] = useState<CheckAnswer[] | null>(null)
   const [nextReady, setNextReady] = useState(false)
-  useEffect(() => speak(words.say, lang), [words.say, lang])
+  const other = secondLanguage(def)
+  useEffect(() => speak(words.say, lang, other), [words.say, lang, other])
   useEffect(() => {
     if (picked === null) return
     const t = setTimeout(() => setNextReady(true), NEXT_DELAY_MS)
@@ -185,7 +190,7 @@ function Question({ skill, item, lang, isCheck, onAnswered, onNext }: { skill: s
     setAll(onAnswered({ right, prompt: words.prompt, given: describe(item.choices[i]), answer: rightLabel }))
     playSound(right ? 'right' : 'miss')
     // After a miss, Sunny says "Let's look together" before the answer and its reason.
-    speak(`${right ? T.lesson.yes : `${T.lesson.lookTogether} ${T.lesson.answerIs(rightLabel)}`} ${words.reason}`, lang)
+    speak(`${right ? T.lesson.yes : `${T.lesson.lookTogether} ${T.lesson.answerIs(rightLabel)}`} ${words.reason}`, lang, other)
   }
   const right = picked === item.answer
   return (
@@ -195,7 +200,7 @@ function Question({ skill, item, lang, isCheck, onAnswered, onNext }: { skill: s
       <div className="ask">
         <p>{words.prompt}</p>
         {canSpeak && (
-          <button className="secondary round" onClick={() => speak(words.say, lang)} aria-label={T.lesson.hear}>
+          <button className="secondary round" onClick={() => speak(words.say, lang, other)} aria-label={T.lesson.hear}>
             <Volume2 />
           </button>
         )}

@@ -29,7 +29,7 @@
     },
     "de": {
       "title": "10 % und 50 % von Mengen",
-      "teach": "Prozent heißt von hundert. 10 % von {n} sind {tenth}, also sind {p} % von {n} {tenth} × {p} ÷ 10 = {answer}.",
+      "teach": "Prozent heißt von hundert. 10 % von {n} sind {tenth}, also sind {p} % von {n} gleich {tenth} × {p} ÷ 10 = {answer}.",
       "prompt": "Was sind {p} % von {n}?",
       "reason": "10 % von {n} sind {tenth}, also sind {p} % {tenth} × {p} ÷ 10 = {answer}."
     },

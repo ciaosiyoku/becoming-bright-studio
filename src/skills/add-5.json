@@ -25,7 +25,7 @@
     },
     "de": {
       "title": "Plus bis 5",
-      "teach": "Beim Plusrechnen fängst du bei der ersten Zahl an und springst vorwärts. {a} und {b} mehr: von {a} {b} Sprünge, bis {answer}.",
+      "teach": "Beim Plusrechnen fängst du bei der ersten Zahl an und springst vorwärts. {a} und {b} mehr: von {a} aus {b} Sprünge, bis {answer}.",
       "prompt": "Was ist {a} + {b}?",
       "reason": "Fang bei {a} an, spring {b} weiter → {answer}."
     },

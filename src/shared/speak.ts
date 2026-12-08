@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useStore } from '@/app/store'
 import type { Lang } from '@/i18n'
-import { forSpeech } from './spoken'
+import { forSpeech, languageParts } from './spoken'
 
 // Reading aloud with the device's own voices (Web Speech API). Nothing is sent anywhere by the app. A device without
 // a voice for the language shows the words only (the speaker buttons hide). One thing is read at a time.
@@ -118,18 +118,27 @@ export function pickVoice<V extends VoiceLike>(voices: V[], lang: Lang, choice: 
   return voicePlan(voices, lang)?.[choice] ?? null
 }
 
-/** Reads a sentence aloud (stopping whatever was being read). */
-export function speak(text: string, lang: Lang) {
+/**
+ * Reads a sentence aloud (stopping whatever was being read). `other`: a second language the sentence mixes in (the
+ * French lessons, taught in English): its words are read by a voice of that language (spoken.ts: languageParts), or
+ * by the main voice when the device has none.
+ */
+export function speak(text: string, lang: Lang, other?: Lang) {
   const picked = pickVoice(voicesOf(lang), lang, option)
   if (!picked) return
   stopSpeaking()
-  // Maths signs, arrows and gaps read as words (spoken.ts).
-  const u = new SpeechSynthesisUtterance(forSpeech(text, lang))
-  u.voice = picked.voice
-  u.lang = picked.voice.lang
-  u.rate = picked.rate
-  u.pitch = picked.pitch
-  speechSynthesis.speak(u)
+  const second = other ? pickVoice(voicesOf(other), other, option) : null
+  const parts = other && second ? languageParts(text, lang, other) : [{ lang, text }]
+  for (const part of parts) {
+    const voice = part.lang === lang ? picked : second!
+    // Maths signs, arrows, units and gaps read as words (spoken.ts).
+    const u = new SpeechSynthesisUtterance(forSpeech(part.text, part.lang))
+    u.voice = voice.voice
+    u.lang = voice.voice.lang
+    u.rate = voice.rate
+    u.pitch = voice.pitch
+    speechSynthesis.speak(u)
+  }
 }
 
 // Each new reading gets a number, so the end of a reading that was stopped is not mistaken for a finished one.

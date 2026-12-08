@@ -73,7 +73,7 @@
     },
     "de": {
       "title": "Prozent von Mengen",
-      "teach": "Prozent heißt von hundert. 10 % von 80 sind 8, also sind 25 % von 80 8 × 25 ÷ 10 = 20.",
+      "teach": "Prozent heißt von hundert. 10 % von 80 sind 8, also sind 25 % von 80 gleich 8 × 25 ÷ 10 = 20.",
       "prompt": "Was sind {p} % von {n}?",
       "reason": "10 % von {n} sind {tenth}, also sind {p} % {tenth} × {p} ÷ 10 = {answer}."
     },

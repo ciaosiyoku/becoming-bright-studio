@@ -295,7 +295,7 @@
     },
     "de": {
       "title": "Dreistellige Zahlen plus und minus",
-      "teach": "Beim Plusrechnen springst du von der ersten Zahl vorwärts, beim Minusrechnen zurück. {a} + {b}: von {a} {b} Sprünge vor → {answer}.",
+      "teach": "Beim Plusrechnen springst du von der ersten Zahl vorwärts, beim Minusrechnen zurück. {a} + {b}: von {a} aus {b} Sprünge vor → {answer}.",
       "prompt": "Was ist {a} {op} {b}?",
       "reason": "",
       "reasons": {
