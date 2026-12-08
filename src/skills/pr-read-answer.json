@@ -1,0 +1,194 @@
+{
+  "id": "pr-read-answer",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 30,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Ada went to the market with Mum. They bought tomatoes and pepper. Ada carried the basket. Who carried the basket?",
+          "Ada",
+          "Mum",
+          "Dad",
+          "It says: “Ada carried the basket.”"
+        ],
+        [
+          "Tunde has a green kite. He flew it on a windy day. The kite went very high. What colour is the kite?",
+          "green",
+          "red",
+          "yellow",
+          "It says: “Tunde has a green kite.”"
+        ],
+        [
+          "It rained all morning. Musa wore his boots. He jumped in a big puddle. What did Musa wear?",
+          "his boots",
+          "his hat",
+          "his slippers",
+          "It says: “Musa wore his boots.”"
+        ],
+        [
+          "Kemi’s school starts at eight o’clock. She leaves home at seven. She walks with her brother. Who does Kemi walk with?",
+          "her brother",
+          "her sister",
+          "her teacher",
+          "It says: “She walks with her brother.”"
+        ],
+        [
+          "Chidi planted a seed in a pot. He watered it every day. Soon a little plant grew. What did Chidi plant?",
+          "a seed",
+          "a tree",
+          "a flower",
+          "It says: “Chidi planted a seed in a pot.”"
+        ],
+        [
+          "Grandma made pounded yam for lunch. Everyone ate it with egusi soup. Bisi asked for more. What soup did they eat?",
+          "egusi soup",
+          "pepper soup",
+          "okra soup",
+          "It says: “Everyone ate it with egusi soup.”"
+        ],
+        [
+          "The bus was full of children. They sang songs all the way. They were going to the zoo. Where were they going?",
+          "to the zoo",
+          "to school",
+          "to the beach",
+          "It says: “They were going to the zoo.”"
+        ],
+        [
+          "Funmi lost her pencil. She looked under her desk. It was in her bag all the time. Where was the pencil?",
+          "in her bag",
+          "under her desk",
+          "on the floor",
+          "It says: “It was in her bag all the time.”"
+        ],
+        [
+          "Emeka has three goats and two hens. He feeds them every morning. How many goats does Emeka have?",
+          "three",
+          "two",
+          "five",
+          "It says: “Emeka has three goats.”"
+        ],
+        [
+          "The sun was very hot. Ngozi sat under a mango tree. She ate a sweet mango. Where did Ngozi sit?",
+          "under a mango tree",
+          "in the house",
+          "by the river",
+          "It says: “Ngozi sat under a mango tree.”"
+        ],
+        [
+          "Dad fixed the old radio. Now it plays music again. Everyone danced. What did Dad fix?",
+          "the radio",
+          "the fan",
+          "the car",
+          "It says: “Dad fixed the old radio.”"
+        ],
+        [
+          "Aisha wrote a letter to her aunt in Kano. She posted it on Friday. Where does her aunt live?",
+          "in Kano",
+          "in Lagos",
+          "in Abuja",
+          "It says: “Aisha wrote to her aunt in Kano.”"
+        ],
+        [
+          "Our class planted flowers by the gate. The flowers are red and yellow. Bees come to visit them. Where are the flowers?",
+          "by the gate",
+          "behind the school",
+          "in the classroom",
+          "It says: “Our class planted flowers by the gate.”"
+        ],
+        [
+          "Tobi woke up late. He ran all the way to school. He was still on time! Was Tobi late for school?",
+          "no, he was on time",
+          "yes, he was late",
+          "he did not go",
+          "It says: “He was still on time.”"
+        ],
+        [
+          "Mum bought a new mat. It is blue with white stars. We put it in the sitting room. What is on the mat?",
+          "white stars",
+          "red flowers",
+          "green fish",
+          "It says: “It is blue with white stars.”"
+        ],
+        [
+          "The cat chased a rat. The rat ran into a hole. The cat sat and waited. Where did the rat go?",
+          "into a hole",
+          "up a tree",
+          "into the kitchen",
+          "It says: “The rat ran into a hole.”"
+        ],
+        [
+          "Uche likes football. He plays every Saturday. His team is called the Lions. When does Uche play football?",
+          "on Saturday",
+          "on Monday",
+          "every day",
+          "It says: “He plays every Saturday.”"
+        ],
+        [
+          "Bola broke a cup. She said sorry to Mum. Mum gave her a hug. What did Bola break?",
+          "a cup",
+          "a plate",
+          "a window",
+          "It says: “Bola broke a cup.”"
+        ],
+        [
+          "The farmer grows cassava and maize. He sells them at the market. What does the farmer grow?",
+          "cassava and maize",
+          "rice and beans",
+          "yams and pepper",
+          "It says: “The farmer grows cassava and maize.”"
+        ],
+        [
+          "Seun has a little sister. Her name is Dami. Dami is two years old. How old is Dami?",
+          "two",
+          "four",
+          "ten",
+          "It says: “Dami is two years old.”"
+        ]
+      ]
+    }
+  },
+  "emoji": "openbook",
+  "example": {
+    "i": 0,
+    "q_en": "Ada went to the market with Mum. They bought tomatoes and pepper. Ada carried the basket. Who carried the basket?",
+    "answer_en": "Ada",
+    "why_en": "It says: “Ada carried the basket.”"
+  },
+  "text": {
+    "en": {
+      "title": "Read and answer",
+      "teach": "Read all of it, then read the question. Find the sentence that answers it.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "pr-ai-ay-oa-ow",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 24,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "rain",
+      "animal-snail",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "snow",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain",
+      "sun-rain"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word rain.",
+          "rain",
+          "ran",
+          "ruin",
+          "r-a-i-n says rain."
+        ],
+        [
+          "Find the word snail.",
+          "snail",
+          "nail",
+          "sail",
+          "s-n-a-i-l says snail."
+        ],
+        [
+          "Find the word paint.",
+          "paint",
+          "pant",
+          "print",
+          "p-a-i-n-t says paint."
+        ],
+        [
+          "Find the word day.",
+          "day",
+          "dry",
+          "dog",
+          "d-a-y says day."
+        ],
+        [
+          "Find the word say.",
+          "say",
+          "saw",
+          "sit",
+          "s-a-y says say."
+        ],
+        [
+          "Find the word tray.",
+          "tray",
+          "try",
+          "toy",
+          "t-r-a-y says tray."
+        ],
+        [
+          "Find the word stay.",
+          "stay",
+          "say",
+          "sty",
+          "s-t-a-y says stay."
+        ],
+        [
+          "Find the word boat.",
+          "boat",
+          "bat",
+          "coat",
+          "b-o-a-t says boat."
+        ],
+        [
+          "Find the word coat.",
+          "coat",
+          "cot",
+          "goat",
+          "c-o-a-t says coat."
+        ],
+        [
+          "Find the word goat.",
+          "goat",
+          "got",
+          "gate",
+          "g-o-a-t says goat."
+        ],
+        [
+          "Find the word soap.",
+          "soap",
+          "soup",
+          "sap",
+          "s-o-a-p says soap."
+        ],
+        [
+          "Find the word toast.",
+          "toast",
+          "test",
+          "coast",
+          "t-o-a-s-t says toast."
+        ],
+        [
+          "Find the word snow.",
+          "snow",
+          "slow",
+          "now",
+          "s-n-o-w says snow."
+        ],
+        [
+          "Find the word grow.",
+          "grow",
+          "glow",
+          "grew",
+          "g-r-o-w says grow."
+        ],
+        [
+          "Find the word low.",
+          "low",
+          "law",
+          "slow",
+          "l-o-w says low."
+        ],
+        [
+          "Find the word chain.",
+          "chain",
+          "chin",
+          "cheap",
+          "c-h-a-i-n says chain."
+        ],
+        [
+          "Find the word nail.",
+          "nail",
+          "nil",
+          "snail",
+          "n-a-i-l says nail."
+        ],
+        [
+          "Find the word clay.",
+          "clay",
+          "claw",
+          "play",
+          "c-l-a-y says clay."
+        ],
+        [
+          "Find the word float.",
+          "float",
+          "flat",
+          "flute",
+          "f-l-o-a-t says float."
+        ],
+        [
+          "Find the word spray.",
+          "spray",
+          "spry",
+          "stray",
+          "s-p-r-a-y says spray."
+        ]
+      ]
+    }
+  },
+  "emoji": "sun-rain",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word rain.",
+    "answer_en": "rain",
+    "why_en": "r-a-i-n says rain."
+  },
+  "text": {
+    "en": {
+      "title": "ai, ay, oa and ow",
+      "teach": "ai and ay say the long a sound: rain, day. oa and ow can say the long o sound: boat, snow.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

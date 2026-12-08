@@ -7,6 +7,7 @@ import type { Subject } from '@/skills/types'
 export const SUBJECT_COLOURS: Record<Subject, { main: string; soft: string; deep: string }> = {
   numbers: { main: '#5aa9e6', soft: '#e4f2fd', deep: '#235e91' },
   words: { main: '#ff8a5b', soft: '#ffeadb', deep: '#9a4413' },
+  primer: { main: '#2fa36b', soft: '#dcf5e8', deep: '#176142' },
   patterns: { main: '#8b5cf6', soft: '#efe8fe', deep: '#5b33c2' },
   science: { main: '#22a06b', soft: '#dcf5ea', deep: '#145f40' },
   french: { main: '#e2557e', soft: '#fde4ef', deep: '#9b2458' },

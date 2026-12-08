@@ -62,7 +62,7 @@ export const de: Strings = {
     parents: 'Einstellungen',
     backupDue: 'Erwachsene: Es ist Zeit für eine Sicherung (in den Einstellungen).',
     choose: 'Such dir eine Fähigkeit aus',
-    subjects: { numbers: 'Mathe', words: 'Englisch', patterns: 'Muster', science: 'Sachkunde', french: 'Französisch', verbal: 'Sprachliches Denken', quantitative: 'Zahlendenken', qualitative: 'Eigenschaften vergleichen' },
+    subjects: { numbers: 'Mathe', words: 'Englisch', primer: 'Fibel', patterns: 'Muster', science: 'Sachkunde', french: 'Französisch', verbal: 'Sprachliches Denken', quantitative: 'Zahlendenken', qualitative: 'Eigenschaften vergleichen' },
     level: (n: number) => `Stufe ${n}`,
     who: 'Wer lernt?',
     yourSkill: 'Deine Fähigkeit',

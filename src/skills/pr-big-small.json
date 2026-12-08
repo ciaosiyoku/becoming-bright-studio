@@ -1,0 +1,242 @@
+{
+  "id": "pr-big-small",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 3,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "fruit-apple",
+      "bus",
+      "cake",
+      "deer",
+      "animal-elephant",
+      "animal-frog",
+      "fruit-grapes",
+      "house",
+      "animal-lady-beetle",
+      "letters",
+      "key",
+      "animal-lion",
+      "fruit-mango",
+      "letters",
+      "animal-octopus",
+      "animal-parrot",
+      "letters",
+      "animal-rabbit",
+      "sun",
+      "animal-tiger",
+      "umbrella",
+      "minibus",
+      "fruit-watermelon",
+      "gift",
+      "letters",
+      "animal-zebra"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which big letter goes with small a?",
+          "A",
+          "H",
+          "V",
+          "Small a and big A are the same letter, as in apple."
+        ],
+        [
+          "Which big letter goes with small b?",
+          "B",
+          "D",
+          "P",
+          "Small b and big B are the same letter, as in bus."
+        ],
+        [
+          "Which big letter goes with small c?",
+          "C",
+          "G",
+          "O",
+          "Small c and big C are the same letter, as in cake."
+        ],
+        [
+          "Which big letter goes with small d?",
+          "D",
+          "B",
+          "O",
+          "Small d and big D are the same letter, as in deer."
+        ],
+        [
+          "Which big letter goes with small e?",
+          "E",
+          "F",
+          "B",
+          "Small e and big E are the same letter, as in elephant."
+        ],
+        [
+          "Which big letter goes with small f?",
+          "F",
+          "E",
+          "P",
+          "Small f and big F are the same letter, as in frog."
+        ],
+        [
+          "Which big letter goes with small g?",
+          "G",
+          "C",
+          "Q",
+          "Small g and big G are the same letter, as in grapes."
+        ],
+        [
+          "Which big letter goes with small h?",
+          "H",
+          "A",
+          "N",
+          "Small h and big H are the same letter, as in house."
+        ],
+        [
+          "Which big letter goes with small i?",
+          "I",
+          "L",
+          "T",
+          "Small i and big I are the same letter, as in insect."
+        ],
+        [
+          "Which big letter goes with small j?",
+          "J",
+          "L",
+          "U",
+          "Small j and big J are the same letter, as in jam."
+        ],
+        [
+          "Which big letter goes with small k?",
+          "K",
+          "X",
+          "R",
+          "Small k and big K are the same letter, as in key."
+        ],
+        [
+          "Which big letter goes with small l?",
+          "L",
+          "I",
+          "J",
+          "Small l and big L are the same letter, as in lion."
+        ],
+        [
+          "Which big letter goes with small m?",
+          "M",
+          "N",
+          "W",
+          "Small m and big M are the same letter, as in mango."
+        ],
+        [
+          "Which big letter goes with small n?",
+          "N",
+          "M",
+          "H",
+          "Small n and big N are the same letter, as in nest."
+        ],
+        [
+          "Which big letter goes with small o?",
+          "O",
+          "Q",
+          "C",
+          "Small o and big O are the same letter, as in octopus."
+        ],
+        [
+          "Which big letter goes with small p?",
+          "P",
+          "R",
+          "B",
+          "Small p and big P are the same letter, as in parrot."
+        ],
+        [
+          "Which big letter goes with small q?",
+          "Q",
+          "O",
+          "G",
+          "Small q and big Q are the same letter, as in queen."
+        ],
+        [
+          "Which big letter goes with small r?",
+          "R",
+          "P",
+          "K",
+          "Small r and big R are the same letter, as in rabbit."
+        ],
+        [
+          "Which big letter goes with small s?",
+          "S",
+          "Z",
+          "C",
+          "Small s and big S are the same letter, as in sun."
+        ],
+        [
+          "Which big letter goes with small t?",
+          "T",
+          "I",
+          "F",
+          "Small t and big T are the same letter, as in tiger."
+        ],
+        [
+          "Which big letter goes with small u?",
+          "U",
+          "V",
+          "J",
+          "Small u and big U are the same letter, as in umbrella."
+        ],
+        [
+          "Which big letter goes with small v?",
+          "V",
+          "U",
+          "Y",
+          "Small v and big V are the same letter, as in van."
+        ],
+        [
+          "Which big letter goes with small w?",
+          "W",
+          "M",
+          "V",
+          "Small w and big W are the same letter, as in watermelon."
+        ],
+        [
+          "Which big letter goes with small x?",
+          "X",
+          "K",
+          "Y",
+          "Small x and big X are the same letter, as in box."
+        ],
+        [
+          "Which big letter goes with small y?",
+          "Y",
+          "V",
+          "X",
+          "Small y and big Y are the same letter, as in yam."
+        ],
+        [
+          "Which big letter goes with small z?",
+          "Z",
+          "S",
+          "N",
+          "Small z and big Z are the same letter, as in zebra."
+        ]
+      ]
+    }
+  },
+  "emoji": "books",
+  "example": {
+    "i": 0,
+    "q_en": "Which big letter goes with small a?",
+    "answer_en": "A",
+    "why_en": "Small a and big A are the same letter, as in apple."
+  },
+  "text": {
+    "en": {
+      "title": "Big and small letters together",
+      "teach": "Each small letter has a big letter that goes with it: a and A, b and B, g and G.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

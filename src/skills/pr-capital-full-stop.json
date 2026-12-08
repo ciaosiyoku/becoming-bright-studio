@@ -1,0 +1,194 @@
+{
+  "id": "pr-capital-full-stop",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 28,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which sentence is written correctly?",
+          "Ada can read a book.",
+          "ada can read a book.",
+          "Ada can read a book",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Tunde is my friend.",
+          "tunde is my friend.",
+          "Tunde is my friend",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "We go to school on Monday.",
+          "we go to school on Monday.",
+          "We go to school on monday.",
+          "A sentence starts with a capital letter and ends with a full stop. Monday starts with a capital letter too."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "I like jollof rice.",
+          "i like jollof rice.",
+          "I like jollof rice",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "The bus is full.",
+          "the bus is full.",
+          "The bus is full",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Musa has a new ball.",
+          "musa has a new ball.",
+          "Musa has a new ball",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "My mum sells fruit at the market.",
+          "my mum sells fruit at the market.",
+          "My mum sells fruit at the market",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "It is very hot today.",
+          "it is very hot today.",
+          "It is very hot today",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Kemi and I play ludo.",
+          "kemi and I play ludo.",
+          "Kemi and i play ludo.",
+          "A sentence starts with a capital letter and ends with a full stop. The word I is always a capital letter."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "The goat ate the grass.",
+          "the goat ate the grass.",
+          "The goat ate the grass",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Lagos is a big city.",
+          "lagos is a big city.",
+          "Lagos is a big city",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Chidi lives in Enugu.",
+          "chidi lives in Enugu.",
+          "Chidi lives in enugu.",
+          "A sentence starts with a capital letter and ends with a full stop. Enugu starts with a capital letter too."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "We eat yam on Sunday.",
+          "we eat yam on Sunday.",
+          "We eat yam on sunday.",
+          "A sentence starts with a capital letter and ends with a full stop. Sunday starts with a capital letter too."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "I can see the moon.",
+          "i can see the moon.",
+          "I can see the moon",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Bisi drew a red fish.",
+          "bisi drew a red fish.",
+          "Bisi drew a red fish",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "The rain fell all night.",
+          "the rain fell all night.",
+          "The rain fell all night",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Emeka wants a drink.",
+          "emeka wants a drink.",
+          "Emeka wants a drink",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Grandma tells us stories.",
+          "grandma tells us stories.",
+          "Grandma tells us stories",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Our teacher is kind.",
+          "our teacher is kind.",
+          "Our teacher is kind",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ],
+        [
+          "Which sentence is written correctly?",
+          "Funmi has two brothers.",
+          "funmi has two brothers.",
+          "Funmi has two brothers",
+          "A sentence starts with a capital letter and ends with a full stop."
+        ]
+      ]
+    }
+  },
+  "emoji": "memo",
+  "example": {
+    "i": 0,
+    "q_en": "Which sentence is written correctly?",
+    "answer_en": "Ada can read a book.",
+    "why_en": "A sentence starts with a capital letter and ends with a full stop."
+  },
+  "text": {
+    "en": {
+      "title": "Capital letters and full stops",
+      "teach": "A sentence starts with a capital letter and ends with a full stop. Names and the word I have capital letters too.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

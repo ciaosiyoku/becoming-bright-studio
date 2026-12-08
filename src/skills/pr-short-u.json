@@ -1,0 +1,195 @@
+{
+  "id": "pr-short-u",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 12,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "sun",
+      "bus",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word sun.",
+          "sun",
+          "sin",
+          "run",
+          "s-u-n says sun."
+        ],
+        [
+          "Find the word bus.",
+          "bus",
+          "bun",
+          "bat",
+          "b-u-s says bus."
+        ],
+        [
+          "Find the word run.",
+          "run",
+          "ran",
+          "rug",
+          "r-u-n says run."
+        ],
+        [
+          "Find the word rug.",
+          "rug",
+          "rag",
+          "bug",
+          "r-u-g says rug."
+        ],
+        [
+          "Find the word bug.",
+          "bug",
+          "bag",
+          "hug",
+          "b-u-g says bug."
+        ],
+        [
+          "Find the word hug.",
+          "hug",
+          "hut",
+          "mug",
+          "h-u-g says hug."
+        ],
+        [
+          "Find the word mug.",
+          "mug",
+          "mud",
+          "jug",
+          "m-u-g says mug."
+        ],
+        [
+          "Find the word jug.",
+          "jug",
+          "jog",
+          "rug",
+          "j-u-g says jug."
+        ],
+        [
+          "Find the word cup.",
+          "cup",
+          "cap",
+          "pup",
+          "c-u-p says cup."
+        ],
+        [
+          "Find the word pup.",
+          "pup",
+          "pip",
+          "cup",
+          "p-u-p says pup."
+        ],
+        [
+          "Find the word cut.",
+          "cut",
+          "cat",
+          "hut",
+          "c-u-t says cut."
+        ],
+        [
+          "Find the word hut.",
+          "hut",
+          "hat",
+          "nut",
+          "h-u-t says hut."
+        ],
+        [
+          "Find the word nut.",
+          "nut",
+          "net",
+          "cut",
+          "n-u-t says nut."
+        ],
+        [
+          "Find the word mud.",
+          "mud",
+          "mad",
+          "bud",
+          "m-u-d says mud."
+        ],
+        [
+          "Find the word bud.",
+          "bud",
+          "bad",
+          "bun",
+          "b-u-d says bud."
+        ],
+        [
+          "Find the word bun.",
+          "bun",
+          "ban",
+          "sun",
+          "b-u-n says bun."
+        ],
+        [
+          "Find the word gum.",
+          "gum",
+          "gem",
+          "hum",
+          "g-u-m says gum."
+        ],
+        [
+          "Find the word hum.",
+          "hum",
+          "him",
+          "gum",
+          "h-u-m says hum."
+        ],
+        [
+          "Find the word tub.",
+          "tub",
+          "tab",
+          "rub",
+          "t-u-b says tub."
+        ],
+        [
+          "Find the word rub.",
+          "rub",
+          "rob",
+          "tub",
+          "r-u-b says rub."
+        ]
+      ]
+    }
+  },
+  "emoji": "memo",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word sun.",
+    "answer_en": "sun",
+    "why_en": "s-u-n says sun."
+  },
+  "text": {
+    "en": {
+      "title": "Reading words with u, as in sun",
+      "teach": "u as in sun: s-u-n says sun. Say each sound, then put them together.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

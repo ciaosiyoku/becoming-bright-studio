@@ -1,0 +1,194 @@
+{
+  "id": "pr-rhyming-words",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 31,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "cake",
+      "music",
+      "music",
+      "star",
+      "music",
+      "bell",
+      "music",
+      "rain",
+      "music",
+      "moon",
+      "music",
+      "music",
+      "music",
+      "music",
+      "house",
+      "music",
+      "music",
+      "animal-fox",
+      "music",
+      "music"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which word rhymes with cake?",
+          "lake",
+          "cook",
+          "cape",
+          "Cake and lake rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with night?",
+          "light",
+          "nine",
+          "nest",
+          "Night and light rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with book?",
+          "look",
+          "boat",
+          "bank",
+          "Book and look rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with star?",
+          "car",
+          "stop",
+          "stir",
+          "Star and car rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with ring?",
+          "king",
+          "rang",
+          "rug",
+          "Ring and king rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with bell?",
+          "shell",
+          "ball",
+          "belt",
+          "Bell and shell rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with coat?",
+          "goat",
+          "cat",
+          "cot",
+          "Coat and goat rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with rain?",
+          "train",
+          "ran",
+          "rail",
+          "Rain and train rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with fish?",
+          "dish",
+          "fist",
+          "fig",
+          "Fish and dish rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with moon?",
+          "spoon",
+          "mean",
+          "mood",
+          "Moon and spoon rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with hat?",
+          "mat",
+          "hot",
+          "hit",
+          "Hat and mat rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with pen?",
+          "hen",
+          "pin",
+          "pan",
+          "Pen and hen rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with sock?",
+          "rock",
+          "sick",
+          "sack",
+          "Sock and rock rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with jug?",
+          "rug",
+          "jog",
+          "jig",
+          "Jug and rug rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with house?",
+          "mouse",
+          "horse",
+          "hose",
+          "House and mouse rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with chair?",
+          "hair",
+          "chain",
+          "cheer",
+          "Chair and hair rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with nose?",
+          "rose",
+          "nest",
+          "nice",
+          "Nose and rose rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with fox?",
+          "box",
+          "fix",
+          "fog",
+          "Fox and box rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with bed?",
+          "red",
+          "bad",
+          "bud",
+          "Bed and red rhyme: they sound the same at the end."
+        ],
+        [
+          "Which word rhymes with sand?",
+          "hand",
+          "send",
+          "sound",
+          "Sand and hand rhyme: they sound the same at the end."
+        ]
+      ]
+    }
+  },
+  "emoji": "music",
+  "example": {
+    "i": 0,
+    "q_en": "Which word rhymes with cake?",
+    "answer_en": "lake",
+    "why_en": "Cake and lake rhyme: they sound the same at the end."
+  },
+  "text": {
+    "en": {
+      "title": "Words that rhyme",
+      "teach": "Words rhyme when they sound the same at the end: cake, lake and snake.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

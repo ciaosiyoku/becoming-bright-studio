@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { AGE_BANDS, bandOf, skillBands, suitsAge } from './ages'
+import { AGE_BANDS, bandOf, skillBands, subjectBands, suitsAge } from './ages'
 import { bankOf } from './bank'
 import { avoidKey, itemKey, makeItem, seeded } from './generate'
 import { ALL_SKILLS as SKILLS } from './all'
@@ -38,7 +38,7 @@ describe('age ranges', () => {
     for (const band of skillBands(def)) counts.set(`${def.subject} ${band}`, (counts.get(`${def.subject} ${band}`) ?? 0) + n)
   }
   for (const subject of SUBJECTS)
-    for (const band of AGE_BANDS)
+    for (const band of subjectBands(subject))
       it(`${subject}, ages ${band}: at least ${PER_RANGE} different questions`, () => {
         expect(counts.get(`${subject} ${band}`) ?? 0).toBeGreaterThanOrEqual(PER_RANGE)
       })
@@ -46,13 +46,14 @@ describe('age ranges', () => {
 
 describe('choice', () => {
   // Owner's request (Nov 2026): every subject has 16 skills of its own for every age range, none shared between ranges.
+  // The Primer (Dec 2026) is for ages 4 to 7 only: 16 skills in each of its two ranges.
   it('puts every skill in exactly one age range', () => {
     for (const def of SKILLS) expect(skillBands(def).length, def.id).toBe(1)
   })
   for (const subject of SUBJECTS)
     for (const band of AGE_BANDS)
-      it(`${subject}, ages ${band}: 16 skills`, () => {
-        expect(SKILLS.filter((s) => s.subject === subject && skillBands(s).includes(band)).length).toBe(16)
+      it(`${subject}, ages ${band}: ${subjectBands(subject).includes(band) ? 16 : 'no'} skills`, () => {
+        expect(SKILLS.filter((s) => s.subject === subject && skillBands(s).includes(band)).length).toBe(subjectBands(subject).includes(band) ? 16 : 0)
       })
 })
 

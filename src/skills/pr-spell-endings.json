@@ -1,0 +1,195 @@
+{
+  "id": "pr-spell-endings",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 19,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "gift",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo"
+    ],
+    "bank": {
+      "en": [
+        [
+          "How do you spell lamp?",
+          "l-a-m-p",
+          "l-a-p",
+          "l-a-m",
+          "lamp is spelt l-a-m-p: listen for both sounds at the end, m and p."
+        ],
+        [
+          "How do you spell camp?",
+          "c-a-m-p",
+          "c-a-p",
+          "c-a-m",
+          "camp is spelt c-a-m-p: listen for both sounds at the end, m and p."
+        ],
+        [
+          "How do you spell jump?",
+          "j-u-m-p",
+          "j-u-p",
+          "j-u-m",
+          "jump is spelt j-u-m-p: listen for both sounds at the end, m and p."
+        ],
+        [
+          "How do you spell pond?",
+          "p-o-n-d",
+          "p-o-d",
+          "p-o-n",
+          "pond is spelt p-o-n-d: listen for both sounds at the end, n and d."
+        ],
+        [
+          "How do you spell hand?",
+          "h-a-n-d",
+          "h-a-d",
+          "h-a-n",
+          "hand is spelt h-a-n-d: listen for both sounds at the end, n and d."
+        ],
+        [
+          "How do you spell sand?",
+          "s-a-n-d",
+          "s-a-d",
+          "s-a-n",
+          "sand is spelt s-a-n-d: listen for both sounds at the end, n and d."
+        ],
+        [
+          "How do you spell tent?",
+          "t-e-n-t",
+          "t-e-t",
+          "t-e-n",
+          "tent is spelt t-e-n-t: listen for both sounds at the end, n and t."
+        ],
+        [
+          "How do you spell milk?",
+          "m-i-l-k",
+          "m-i-k",
+          "m-i-l",
+          "milk is spelt m-i-l-k: listen for both sounds at the end, l and k."
+        ],
+        [
+          "How do you spell desk?",
+          "d-e-s-k",
+          "d-e-k",
+          "d-e-s",
+          "desk is spelt d-e-s-k: listen for both sounds at the end, s and k."
+        ],
+        [
+          "How do you spell nest?",
+          "n-e-s-t",
+          "n-e-t",
+          "n-e-s",
+          "nest is spelt n-e-s-t: listen for both sounds at the end, s and t."
+        ],
+        [
+          "How do you spell fast?",
+          "f-a-s-t",
+          "f-a-t",
+          "f-a-s",
+          "fast is spelt f-a-s-t: listen for both sounds at the end, s and t."
+        ],
+        [
+          "How do you spell lost?",
+          "l-o-s-t",
+          "l-o-t",
+          "l-o-s",
+          "lost is spelt l-o-s-t: listen for both sounds at the end, s and t."
+        ],
+        [
+          "How do you spell gift?",
+          "g-i-f-t",
+          "g-i-t",
+          "g-i-f",
+          "gift is spelt g-i-f-t: listen for both sounds at the end, f and t."
+        ],
+        [
+          "How do you spell soft?",
+          "s-o-f-t",
+          "s-o-t",
+          "s-o-f",
+          "soft is spelt s-o-f-t: listen for both sounds at the end, f and t."
+        ],
+        [
+          "How do you spell belt?",
+          "b-e-l-t",
+          "b-e-t",
+          "b-e-l",
+          "belt is spelt b-e-l-t: listen for both sounds at the end, l and t."
+        ],
+        [
+          "How do you spell help?",
+          "h-e-l-p",
+          "h-e-p",
+          "h-e-l",
+          "help is spelt h-e-l-p: listen for both sounds at the end, l and p."
+        ],
+        [
+          "How do you spell bank?",
+          "b-a-n-k",
+          "b-a-k",
+          "b-a-n",
+          "bank is spelt b-a-n-k: listen for both sounds at the end, n and k."
+        ],
+        [
+          "How do you spell pink?",
+          "p-i-n-k",
+          "p-i-k",
+          "p-i-n",
+          "pink is spelt p-i-n-k: listen for both sounds at the end, n and k."
+        ],
+        [
+          "How do you spell must?",
+          "m-u-s-t",
+          "m-u-t",
+          "m-u-s",
+          "must is spelt m-u-s-t: listen for both sounds at the end, s and t."
+        ],
+        [
+          "How do you spell list?",
+          "l-i-s-t",
+          "l-i-t",
+          "l-i-s",
+          "list is spelt l-i-s-t: listen for both sounds at the end, s and t."
+        ]
+      ]
+    }
+  },
+  "emoji": "memo",
+  "example": {
+    "i": 0,
+    "q_en": "How do you spell lamp?",
+    "answer_en": "l-a-m-p",
+    "why_en": "lamp is spelt l-a-m-p: listen for both sounds at the end, m and p."
+  },
+  "text": {
+    "en": {
+      "title": "Spell words that end in two sounds",
+      "teach": "Listen to the end of a word: lamp ends with two sounds, m and p, so it has both letters: l-a-m-p.",
+      "prompt": "Listen. Which is the right spelling?",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

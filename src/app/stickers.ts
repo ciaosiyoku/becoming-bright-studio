@@ -31,7 +31,7 @@ export interface Sticker {
 
 const SUBJECTS: Subject[] = ['numbers', 'words', 'patterns', 'science', 'french', 'verbal', 'quantitative', 'qualitative']
 /** Short names in sticker ids. */
-const ID: Record<Subject, string> = { numbers: 'maths', words: 'english', patterns: 'patterns', science: 'science', french: 'french', verbal: 'verbal', quantitative: 'quantitative', qualitative: 'qualitative' }
+const ID: Record<Subject, string> = { numbers: 'maths', words: 'english', primer: 'primer', patterns: 'patterns', science: 'science', french: 'french', verbal: 'verbal', quantitative: 'quantitative', qualitative: 'qualitative' }
 
 /** The first twelve, as they were (their ids and pictures stay). */
 const FIRST: Sticker[] = [

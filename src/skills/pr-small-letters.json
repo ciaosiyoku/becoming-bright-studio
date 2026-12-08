@@ -1,0 +1,243 @@
+{
+  "id": "pr-small-letters",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 2,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "fruit-apple",
+      "bus",
+      "cake",
+      "deer",
+      "animal-elephant",
+      "animal-frog",
+      "fruit-grapes",
+      "house",
+      "animal-lady-beetle",
+      "letters",
+      "key",
+      "animal-lion",
+      "fruit-mango",
+      "letters",
+      "animal-octopus",
+      "animal-parrot",
+      "letters",
+      "animal-rabbit",
+      "sun",
+      "animal-tiger",
+      "umbrella",
+      "minibus",
+      "fruit-watermelon",
+      "gift",
+      "letters",
+      "animal-zebra"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the small letter a.",
+          "a",
+          "o",
+          "e",
+          "This is small a, the letter at the start of apple."
+        ],
+        [
+          "Find the small letter b.",
+          "b",
+          "d",
+          "p",
+          "This is small b, the letter at the start of bus."
+        ],
+        [
+          "Find the small letter c.",
+          "c",
+          "e",
+          "o",
+          "This is small c, the letter at the start of cake."
+        ],
+        [
+          "Find the small letter d.",
+          "d",
+          "b",
+          "q",
+          "This is small d, the letter at the start of deer."
+        ],
+        [
+          "Find the small letter e.",
+          "e",
+          "c",
+          "a",
+          "This is small e, the letter at the start of elephant."
+        ],
+        [
+          "Find the small letter f.",
+          "f",
+          "t",
+          "l",
+          "This is small f, the letter at the start of frog."
+        ],
+        [
+          "Find the small letter g.",
+          "g",
+          "q",
+          "y",
+          "This is small g, the letter at the start of grapes."
+        ],
+        [
+          "Find the small letter h.",
+          "h",
+          "n",
+          "b",
+          "This is small h, the letter at the start of house."
+        ],
+        [
+          "Find the small letter i.",
+          "i",
+          "j",
+          "l",
+          "This is small i, the letter at the start of insect."
+        ],
+        [
+          "Find the small letter j.",
+          "j",
+          "i",
+          "y",
+          "This is small j, the letter at the start of jam."
+        ],
+        [
+          "Find the small letter k.",
+          "k",
+          "h",
+          "x",
+          "This is small k, the letter at the start of key."
+        ],
+        [
+          "Find the small letter l.",
+          "l",
+          "i",
+          "t",
+          "This is small l, the letter at the start of lion."
+        ],
+        [
+          "Find the small letter m.",
+          "m",
+          "n",
+          "w",
+          "This is small m, the letter at the start of mango."
+        ],
+        [
+          "Find the small letter n.",
+          "n",
+          "m",
+          "h",
+          "This is small n, the letter at the start of nest."
+        ],
+        [
+          "Find the small letter o.",
+          "o",
+          "a",
+          "c",
+          "This is small o, the letter at the start of octopus."
+        ],
+        [
+          "Find the small letter p.",
+          "p",
+          "q",
+          "b",
+          "This is small p, the letter at the start of parrot."
+        ],
+        [
+          "Find the small letter q.",
+          "q",
+          "p",
+          "g",
+          "This is small q, the letter at the start of queen."
+        ],
+        [
+          "Find the small letter r.",
+          "r",
+          "n",
+          "v",
+          "This is small r, the letter at the start of rabbit."
+        ],
+        [
+          "Find the small letter s.",
+          "s",
+          "z",
+          "c",
+          "This is small s, the letter at the start of sun."
+        ],
+        [
+          "Find the small letter t.",
+          "t",
+          "f",
+          "l",
+          "This is small t, the letter at the start of tiger."
+        ],
+        [
+          "Find the small letter u.",
+          "u",
+          "n",
+          "v",
+          "This is small u, the letter at the start of umbrella."
+        ],
+        [
+          "Find the small letter v.",
+          "v",
+          "u",
+          "w",
+          "This is small v, the letter at the start of van."
+        ],
+        [
+          "Find the small letter w.",
+          "w",
+          "v",
+          "m",
+          "This is small w, the letter at the start of watermelon."
+        ],
+        [
+          "Find the small letter x.",
+          "x",
+          "k",
+          "y",
+          "This is small x, the letter at the end of box."
+        ],
+        [
+          "Find the small letter y.",
+          "y",
+          "g",
+          "v",
+          "This is small y, the letter at the start of yam."
+        ],
+        [
+          "Find the small letter z.",
+          "z",
+          "s",
+          "x",
+          "This is small z, the letter at the start of zebra."
+        ]
+      ]
+    }
+  },
+  "emoji": "memo",
+  "example": {
+    "i": 0,
+    "q_en": "Find the small letter a.",
+    "answer_en": "a",
+    "why_en": "This is small a, the letter at the start of apple."
+  },
+  "text": {
+    "en": {
+      "title": "Small letters a to z",
+      "teach": "Small letters are the ones we read most. Look closely: b and d face different ways.",
+      "prompt": "Listen, then tap the small letter you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

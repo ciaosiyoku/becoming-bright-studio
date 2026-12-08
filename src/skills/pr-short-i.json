@@ -1,0 +1,195 @@
+{
+  "id": "pr-short-i",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 10,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word pig.",
+          "pig",
+          "peg",
+          "big",
+          "p-i-g says pig."
+        ],
+        [
+          "Find the word big.",
+          "big",
+          "bag",
+          "dig",
+          "b-i-g says big."
+        ],
+        [
+          "Find the word dig.",
+          "dig",
+          "dog",
+          "wig",
+          "d-i-g says dig."
+        ],
+        [
+          "Find the word wig.",
+          "wig",
+          "win",
+          "wag",
+          "w-i-g says wig."
+        ],
+        [
+          "Find the word pin.",
+          "pin",
+          "pen",
+          "tin",
+          "p-i-n says pin."
+        ],
+        [
+          "Find the word tin.",
+          "tin",
+          "ten",
+          "fin",
+          "t-i-n says tin."
+        ],
+        [
+          "Find the word fin.",
+          "fin",
+          "fan",
+          "bin",
+          "f-i-n says fin."
+        ],
+        [
+          "Find the word bin.",
+          "bin",
+          "ban",
+          "pin",
+          "b-i-n says bin."
+        ],
+        [
+          "Find the word sit.",
+          "sit",
+          "sat",
+          "hit",
+          "s-i-t says sit."
+        ],
+        [
+          "Find the word hit.",
+          "hit",
+          "hat",
+          "hip",
+          "h-i-t says hit."
+        ],
+        [
+          "Find the word lip.",
+          "lip",
+          "lap",
+          "hip",
+          "l-i-p says lip."
+        ],
+        [
+          "Find the word hip.",
+          "hip",
+          "hop",
+          "him",
+          "h-i-p says hip."
+        ],
+        [
+          "Find the word zip.",
+          "zip",
+          "zap",
+          "sip",
+          "z-i-p says zip."
+        ],
+        [
+          "Find the word six.",
+          "six",
+          "sit",
+          "fix",
+          "s-i-x says six."
+        ],
+        [
+          "Find the word kid.",
+          "kid",
+          "kit",
+          "lid",
+          "k-i-d says kid."
+        ],
+        [
+          "Find the word lid.",
+          "lid",
+          "led",
+          "kid",
+          "l-i-d says lid."
+        ],
+        [
+          "Find the word mix.",
+          "mix",
+          "fix",
+          "max",
+          "m-i-x says mix."
+        ],
+        [
+          "Find the word fix.",
+          "fix",
+          "six",
+          "fox",
+          "f-i-x says fix."
+        ],
+        [
+          "Find the word win.",
+          "win",
+          "wit",
+          "bin",
+          "w-i-n says win."
+        ],
+        [
+          "Find the word rib.",
+          "rib",
+          "rob",
+          "rid",
+          "r-i-b says rib."
+        ]
+      ]
+    }
+  },
+  "emoji": "books",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word pig.",
+    "answer_en": "pig",
+    "why_en": "p-i-g says pig."
+  },
+  "text": {
+    "en": {
+      "title": "Reading words with i, as in pig",
+      "teach": "i as in pig: p-i-g says pig. Say each sound, then put them together.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

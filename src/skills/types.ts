@@ -57,7 +57,7 @@ export interface SkillDef {
  */
 export type SkillMeta = Omit<SkillDef, 'params'>
 
-export type Subject = 'numbers' | 'words' | 'patterns' | 'science' | 'french' | 'verbal' | 'quantitative' | 'qualitative'
+export type Subject = 'numbers' | 'words' | 'primer' | 'patterns' | 'science' | 'french' | 'verbal' | 'quantitative' | 'qualitative'
 
 export type GeneratorKind = 'count' | 'add' | 'subtract' | 'one-more' | 'one-less' | 'bigger' | 'first-sound' | 'a-an' | 'rhyme' | CalcKind | WordKind | BankKind | ReasonKind
 

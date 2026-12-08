@@ -1,0 +1,195 @@
+{
+  "id": "pr-short-a",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 8,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "openbook",
+      "animal-bat",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "minibus",
+      "openbook",
+      "openbook",
+      "map",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word cat.",
+          "cat",
+          "hat",
+          "cut",
+          "c-a-t says cat."
+        ],
+        [
+          "Find the word bat.",
+          "bat",
+          "bad",
+          "bit",
+          "b-a-t says bat."
+        ],
+        [
+          "Find the word hat.",
+          "hat",
+          "hot",
+          "ham",
+          "h-a-t says hat."
+        ],
+        [
+          "Find the word mat.",
+          "mat",
+          "map",
+          "man",
+          "m-a-t says mat."
+        ],
+        [
+          "Find the word rat.",
+          "rat",
+          "ran",
+          "rot",
+          "r-a-t says rat."
+        ],
+        [
+          "Find the word fan.",
+          "fan",
+          "fin",
+          "can",
+          "f-a-n says fan."
+        ],
+        [
+          "Find the word man.",
+          "man",
+          "men",
+          "mat",
+          "m-a-n says man."
+        ],
+        [
+          "Find the word pan.",
+          "pan",
+          "pin",
+          "pat",
+          "p-a-n says pan."
+        ],
+        [
+          "Find the word van.",
+          "van",
+          "can",
+          "vet",
+          "v-a-n says van."
+        ],
+        [
+          "Find the word can.",
+          "can",
+          "cap",
+          "cot",
+          "c-a-n says can."
+        ],
+        [
+          "Find the word cap.",
+          "cap",
+          "cup",
+          "tap",
+          "c-a-p says cap."
+        ],
+        [
+          "Find the word map.",
+          "map",
+          "mop",
+          "mad",
+          "m-a-p says map."
+        ],
+        [
+          "Find the word tap.",
+          "tap",
+          "top",
+          "tan",
+          "t-a-p says tap."
+        ],
+        [
+          "Find the word bag.",
+          "bag",
+          "big",
+          "bad",
+          "b-a-g says bag."
+        ],
+        [
+          "Find the word rag.",
+          "rag",
+          "rug",
+          "ram",
+          "r-a-g says rag."
+        ],
+        [
+          "Find the word jam.",
+          "jam",
+          "ham",
+          "jet",
+          "j-a-m says jam."
+        ],
+        [
+          "Find the word ram.",
+          "ram",
+          "rim",
+          "rat",
+          "r-a-m says ram."
+        ],
+        [
+          "Find the word dad.",
+          "dad",
+          "did",
+          "mad",
+          "d-a-d says dad."
+        ],
+        [
+          "Find the word pad.",
+          "pad",
+          "pod",
+          "sad",
+          "p-a-d says pad."
+        ],
+        [
+          "Find the word sad.",
+          "sad",
+          "sat",
+          "bad",
+          "s-a-d says sad."
+        ]
+      ]
+    }
+  },
+  "emoji": "openbook",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word cat.",
+    "answer_en": "cat",
+    "why_en": "c-a-t says cat."
+  },
+  "text": {
+    "en": {
+      "title": "Reading words with a, as in cat",
+      "teach": "a as in cat: c-a-t says cat. Say each sound, then put them together.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

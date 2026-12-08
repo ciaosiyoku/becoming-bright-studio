@@ -1,0 +1,227 @@
+{
+  "id": "pr-two-letter-words",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 7,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word at.",
+          "at",
+          "an",
+          "it",
+          "a-t says at."
+        ],
+        [
+          "Find the word an.",
+          "an",
+          "at",
+          "in",
+          "a-n says an."
+        ],
+        [
+          "Find the word am.",
+          "am",
+          "an",
+          "as",
+          "a-m says am."
+        ],
+        [
+          "Find the word as.",
+          "as",
+          "is",
+          "at",
+          "a-s says as."
+        ],
+        [
+          "Find the word in.",
+          "in",
+          "on",
+          "an",
+          "i-n says in."
+        ],
+        [
+          "Find the word is.",
+          "is",
+          "it",
+          "as",
+          "i-s says is."
+        ],
+        [
+          "Find the word it.",
+          "it",
+          "at",
+          "is",
+          "i-t says it."
+        ],
+        [
+          "Find the word if.",
+          "if",
+          "it",
+          "of",
+          "i-f says if."
+        ],
+        [
+          "Find the word on.",
+          "on",
+          "in",
+          "no",
+          "o-n says on."
+        ],
+        [
+          "Find the word of.",
+          "of",
+          "on",
+          "if",
+          "o-f says of."
+        ],
+        [
+          "Find the word up.",
+          "up",
+          "us",
+          "at",
+          "u-p says up."
+        ],
+        [
+          "Find the word us.",
+          "us",
+          "up",
+          "as",
+          "u-s says us."
+        ],
+        [
+          "Find the word we.",
+          "we",
+          "me",
+          "he",
+          "w-e says we."
+        ],
+        [
+          "Find the word he.",
+          "he",
+          "we",
+          "be",
+          "h-e says he."
+        ],
+        [
+          "Find the word me.",
+          "me",
+          "my",
+          "we",
+          "m-e says me."
+        ],
+        [
+          "Find the word be.",
+          "be",
+          "he",
+          "by",
+          "b-e says be."
+        ],
+        [
+          "Find the word go.",
+          "go",
+          "so",
+          "no",
+          "g-o says go."
+        ],
+        [
+          "Find the word no.",
+          "no",
+          "on",
+          "so",
+          "n-o says no."
+        ],
+        [
+          "Find the word so.",
+          "so",
+          "go",
+          "to",
+          "s-o says so."
+        ],
+        [
+          "Find the word to.",
+          "to",
+          "do",
+          "go",
+          "t-o says to."
+        ],
+        [
+          "Find the word do.",
+          "do",
+          "to",
+          "no",
+          "d-o says do."
+        ],
+        [
+          "Find the word my.",
+          "my",
+          "me",
+          "by",
+          "m-y says my."
+        ],
+        [
+          "Find the word by.",
+          "by",
+          "my",
+          "be",
+          "b-y says by."
+        ],
+        [
+          "Find the word ox.",
+          "ox",
+          "on",
+          "of",
+          "o-x says ox."
+        ]
+      ]
+    }
+  },
+  "emoji": "letters",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word at.",
+    "answer_en": "at",
+    "why_en": "a-t says at."
+  },
+  "text": {
+    "en": {
+      "title": "Two-letter words",
+      "teach": "Small words have just two sounds. Put them together: a-t says at, u-p says up.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

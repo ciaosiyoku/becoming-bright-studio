@@ -1,0 +1,195 @@
+{
+  "id": "pr-middle-sound",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 13,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "gift",
+      "sun",
+      "speech",
+      "speech",
+      "minibus",
+      "speech",
+      "speech",
+      "speech",
+      "bus"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which sound is in the middle of bag?",
+          "a",
+          "e",
+          "i",
+          "b-a-g: the middle sound is a."
+        ],
+        [
+          "Which sound is in the middle of hat?",
+          "a",
+          "i",
+          "o",
+          "h-a-t: the middle sound is a."
+        ],
+        [
+          "Which sound is in the middle of jam?",
+          "a",
+          "o",
+          "u",
+          "j-a-m: the middle sound is a."
+        ],
+        [
+          "Which sound is in the middle of pen?",
+          "e",
+          "u",
+          "a",
+          "p-e-n: the middle sound is e."
+        ],
+        [
+          "Which sound is in the middle of leg?",
+          "e",
+          "a",
+          "i",
+          "l-e-g: the middle sound is e."
+        ],
+        [
+          "Which sound is in the middle of web?",
+          "e",
+          "i",
+          "o",
+          "w-e-b: the middle sound is e."
+        ],
+        [
+          "Which sound is in the middle of pig?",
+          "i",
+          "o",
+          "u",
+          "p-i-g: the middle sound is i."
+        ],
+        [
+          "Which sound is in the middle of lip?",
+          "i",
+          "u",
+          "a",
+          "l-i-p: the middle sound is i."
+        ],
+        [
+          "Which sound is in the middle of six?",
+          "i",
+          "a",
+          "e",
+          "s-i-x: the middle sound is i."
+        ],
+        [
+          "Which sound is in the middle of dog?",
+          "o",
+          "e",
+          "i",
+          "d-o-g: the middle sound is o."
+        ],
+        [
+          "Which sound is in the middle of mop?",
+          "o",
+          "i",
+          "u",
+          "m-o-p: the middle sound is o."
+        ],
+        [
+          "Which sound is in the middle of box?",
+          "o",
+          "u",
+          "a",
+          "b-o-x: the middle sound is o."
+        ],
+        [
+          "Which sound is in the middle of sun?",
+          "u",
+          "a",
+          "e",
+          "s-u-n: the middle sound is u."
+        ],
+        [
+          "Which sound is in the middle of mug?",
+          "u",
+          "e",
+          "i",
+          "m-u-g: the middle sound is u."
+        ],
+        [
+          "Which sound is in the middle of cup?",
+          "u",
+          "i",
+          "o",
+          "c-u-p: the middle sound is u."
+        ],
+        [
+          "Which sound is in the middle of van?",
+          "a",
+          "u",
+          "e",
+          "v-a-n: the middle sound is a."
+        ],
+        [
+          "Which sound is in the middle of bed?",
+          "e",
+          "a",
+          "i",
+          "b-e-d: the middle sound is e."
+        ],
+        [
+          "Which sound is in the middle of fin?",
+          "i",
+          "e",
+          "o",
+          "f-i-n: the middle sound is i."
+        ],
+        [
+          "Which sound is in the middle of hot?",
+          "o",
+          "i",
+          "u",
+          "h-o-t: the middle sound is o."
+        ],
+        [
+          "Which sound is in the middle of bus?",
+          "u",
+          "o",
+          "a",
+          "b-u-s: the middle sound is u."
+        ]
+      ]
+    }
+  },
+  "emoji": "speech",
+  "example": {
+    "i": 0,
+    "q_en": "Which sound is in the middle of bag?",
+    "answer_en": "a",
+    "why_en": "b-a-g: the middle sound is a."
+  },
+  "text": {
+    "en": {
+      "title": "The sound in the middle",
+      "teach": "Say a word slowly: c-a-t. The sound in the middle is a.",
+      "prompt": "Listen. Which sound is in the middle?",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

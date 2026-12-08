@@ -1,0 +1,195 @@
+{
+  "id": "pr-blends-l",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 17,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "letters",
+      "letters",
+      "clock",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "sled",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word black.",
+          "black",
+          "back",
+          "block",
+          "b-l-a-c-k says black."
+        ],
+        [
+          "Find the word clap.",
+          "clap",
+          "cap",
+          "slap",
+          "c-l-a-p says clap."
+        ],
+        [
+          "Find the word clock.",
+          "clock",
+          "lock",
+          "click",
+          "c-l-o-c-k says clock."
+        ],
+        [
+          "Find the word club.",
+          "club",
+          "cub",
+          "clip",
+          "c-l-u-b says club."
+        ],
+        [
+          "Find the word flag.",
+          "flag",
+          "flat",
+          "frog",
+          "f-l-a-g says flag."
+        ],
+        [
+          "Find the word flat.",
+          "flat",
+          "fat",
+          "flap",
+          "f-l-a-t says flat."
+        ],
+        [
+          "Find the word flip.",
+          "flip",
+          "lip",
+          "slip",
+          "f-l-i-p says flip."
+        ],
+        [
+          "Find the word glad.",
+          "glad",
+          "lad",
+          "glum",
+          "g-l-a-d says glad."
+        ],
+        [
+          "Find the word glass.",
+          "glass",
+          "grass",
+          "class",
+          "g-l-a-s-s says glass."
+        ],
+        [
+          "Find the word plan.",
+          "plan",
+          "pan",
+          "plum",
+          "p-l-a-n says plan."
+        ],
+        [
+          "Find the word plug.",
+          "plug",
+          "pug",
+          "slug",
+          "p-l-u-g says plug."
+        ],
+        [
+          "Find the word plum.",
+          "plum",
+          "plus",
+          "glum",
+          "p-l-u-m says plum."
+        ],
+        [
+          "Find the word slip.",
+          "slip",
+          "sip",
+          "ship",
+          "s-l-i-p says slip."
+        ],
+        [
+          "Find the word sled.",
+          "sled",
+          "led",
+          "slid",
+          "s-l-e-d says sled."
+        ],
+        [
+          "Find the word slug.",
+          "slug",
+          "snug",
+          "plug",
+          "s-l-u-g says slug."
+        ],
+        [
+          "Find the word clip.",
+          "clip",
+          "lip",
+          "slip",
+          "c-l-i-p says clip."
+        ],
+        [
+          "Find the word fly.",
+          "fly",
+          "fry",
+          "sly",
+          "f-l-y says fly."
+        ],
+        [
+          "Find the word glow.",
+          "glow",
+          "grow",
+          "slow",
+          "g-l-o-w says glow."
+        ],
+        [
+          "Find the word blink.",
+          "blink",
+          "link",
+          "brink",
+          "b-l-i-n-k says blink."
+        ],
+        [
+          "Find the word slam.",
+          "slam",
+          "slim",
+          "clam",
+          "s-l-a-m says slam."
+        ]
+      ]
+    }
+  },
+  "emoji": "letters",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word black.",
+    "answer_en": "black",
+    "why_en": "b-l-a-c-k says black."
+  },
+  "text": {
+    "en": {
+      "title": "Two sounds together: bl, cl, fl",
+      "teach": "Some words start with two sounds that slide together: f-l-a-g says flag, c-l-a-p says clap.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

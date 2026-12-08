@@ -1,0 +1,234 @@
+{
+  "id": "pr-start-letters",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 6,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "fruit-apple",
+      "bus",
+      "cake",
+      "deer",
+      "animal-elephant",
+      "animal-frog",
+      "fruit-grapes",
+      "house",
+      "animal-lady-beetle",
+      "letters",
+      "key",
+      "animal-lion",
+      "fruit-mango",
+      "letters",
+      "animal-octopus",
+      "animal-parrot",
+      "letters",
+      "animal-rabbit",
+      "sun",
+      "animal-tiger",
+      "umbrella",
+      "minibus",
+      "fruit-watermelon",
+      "letters",
+      "animal-zebra"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which letter do ant, apple and arm start with?",
+          "a",
+          "b",
+          "m",
+          "Ant, apple and arm all start with the a sound: a-a-ant."
+        ],
+        [
+          "Which letter do ball, bus and bed start with?",
+          "b",
+          "f",
+          "p",
+          "Ball, bus and bed all start with the b sound: b-b-ball."
+        ],
+        [
+          "Which letter do cat, cake and cup start with?",
+          "c",
+          "f",
+          "p",
+          "Cat, cake and cup all start with the c sound: c-c-cat."
+        ],
+        [
+          "Which letter do dog, deer and drum start with?",
+          "d",
+          "l",
+          "t",
+          "Dog, deer and drum all start with the d sound: d-d-dog."
+        ],
+        [
+          "Which letter do egg, elephant and end start with?",
+          "e",
+          "l",
+          "t",
+          "Egg, elephant and end all start with the e sound: e-e-egg."
+        ],
+        [
+          "Which letter do fish, frog and fan start with?",
+          "f",
+          "n",
+          "a",
+          "Fish, frog and fan all start with the f sound: f-f-fish."
+        ],
+        [
+          "Which letter do goat, grapes and gate start with?",
+          "g",
+          "n",
+          "a",
+          "Goat, grapes and gate all start with the g sound: g-g-goat."
+        ],
+        [
+          "Which letter do hen, house and hat start with?",
+          "h",
+          "r",
+          "i",
+          "Hen, house and hat all start with the h sound: h-h-hen."
+        ],
+        [
+          "Which letter do ink, insect and igloo start with?",
+          "i",
+          "r",
+          "o",
+          "Ink, insect and igloo all start with the i sound: i-i-ink."
+        ],
+        [
+          "Which letter do jug, jam and jump start with?",
+          "j",
+          "t",
+          "o",
+          "Jug, jam and jump all start with the j sound: j-j-jug."
+        ],
+        [
+          "Which letter do kite, key and king start with?",
+          "k",
+          "w",
+          "u",
+          "Kite, key and king all start with the k sound: k-k-kite."
+        ],
+        [
+          "Which letter do leg, lion and lamp start with?",
+          "l",
+          "e",
+          "d",
+          "Leg, lion and lamp all start with the l sound: l-l-leg."
+        ],
+        [
+          "Which letter do mat, mango and moon start with?",
+          "m",
+          "i",
+          "f",
+          "Mat, mango and moon all start with the m sound: m-m-mat."
+        ],
+        [
+          "Which letter do nest, net and nose start with?",
+          "n",
+          "o",
+          "h",
+          "Nest, net and nose all start with the n sound: n-n-nest."
+        ],
+        [
+          "Which letter do ox, octopus and on start with?",
+          "o",
+          "u",
+          "l",
+          "Ox, octopus and on all start with the o sound: o-o-ox."
+        ],
+        [
+          "Which letter do pot, parrot and pen start with?",
+          "p",
+          "b",
+          "m",
+          "Pot, parrot and pen all start with the p sound: p-p-pot."
+        ],
+        [
+          "Which letter do queen, quick and quiet start with?",
+          "q",
+          "b",
+          "m",
+          "Queen, quick and quiet all start with the q sound: q-q-queen."
+        ],
+        [
+          "Which letter do rat, rabbit and red start with?",
+          "r",
+          "f",
+          "p",
+          "Rat, rabbit and red all start with the r sound: r-r-rat."
+        ],
+        [
+          "Which letter do sun, sock and sand start with?",
+          "s",
+          "f",
+          "p",
+          "Sun, sock and sand all start with the s sound: s-s-sun."
+        ],
+        [
+          "Which letter do tap, tiger and ten start with?",
+          "t",
+          "l",
+          "w",
+          "Tap, tiger and ten all start with the t sound: t-t-tap."
+        ],
+        [
+          "Which letter do up, umbrella and under start with?",
+          "u",
+          "m",
+          "w",
+          "Up, umbrella and under all start with the u sound: u-u-up."
+        ],
+        [
+          "Which letter do van, vest and vet start with?",
+          "v",
+          "m",
+          "w",
+          "Van, vest and vet all start with the v sound: v-v-van."
+        ],
+        [
+          "Which letter do web, watermelon and wet start with?",
+          "w",
+          "p",
+          "i",
+          "Web, watermelon and wet all start with the w sound: w-w-web."
+        ],
+        [
+          "Which letter do yam, yes and yellow start with?",
+          "y",
+          "t",
+          "u",
+          "Yam, yes and yellow all start with the y sound: y-y-yam."
+        ],
+        [
+          "Which letter do zebra, zip and zoo start with?",
+          "z",
+          "t",
+          "o",
+          "Zebra, zip and zoo all start with the z sound: z-z-zebra."
+        ]
+      ]
+    }
+  },
+  "emoji": "speech",
+  "example": {
+    "i": 0,
+    "q_en": "Which letter do ant, apple and arm start with?",
+    "answer_en": "a",
+    "why_en": "Ant, apple and arm all start with the a sound: a-a-ant."
+  },
+  "text": {
+    "en": {
+      "title": "Words that start the same",
+      "teach": "Some words start with the same sound: bus, ball and bed all start with b.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

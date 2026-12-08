@@ -1,0 +1,195 @@
+{
+  "id": "pr-short-e",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 9,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word hen.",
+          "hen",
+          "pen",
+          "him",
+          "h-e-n says hen."
+        ],
+        [
+          "Find the word bed.",
+          "bed",
+          "bad",
+          "bud",
+          "b-e-d says bed."
+        ],
+        [
+          "Find the word red.",
+          "red",
+          "rod",
+          "fed",
+          "r-e-d says red."
+        ],
+        [
+          "Find the word pen.",
+          "pen",
+          "pin",
+          "hen",
+          "p-e-n says pen."
+        ],
+        [
+          "Find the word ten.",
+          "ten",
+          "tin",
+          "net",
+          "t-e-n says ten."
+        ],
+        [
+          "Find the word net.",
+          "net",
+          "nut",
+          "wet",
+          "n-e-t says net."
+        ],
+        [
+          "Find the word wet.",
+          "wet",
+          "web",
+          "wit",
+          "w-e-t says wet."
+        ],
+        [
+          "Find the word jet.",
+          "jet",
+          "jot",
+          "get",
+          "j-e-t says jet."
+        ],
+        [
+          "Find the word leg.",
+          "leg",
+          "log",
+          "peg",
+          "l-e-g says leg."
+        ],
+        [
+          "Find the word peg.",
+          "peg",
+          "pig",
+          "beg",
+          "p-e-g says peg."
+        ],
+        [
+          "Find the word men.",
+          "men",
+          "man",
+          "met",
+          "m-e-n says men."
+        ],
+        [
+          "Find the word set.",
+          "set",
+          "sat",
+          "sit",
+          "s-e-t says set."
+        ],
+        [
+          "Find the word vet.",
+          "vet",
+          "vat",
+          "yet",
+          "v-e-t says vet."
+        ],
+        [
+          "Find the word web.",
+          "web",
+          "wet",
+          "wed",
+          "w-e-b says web."
+        ],
+        [
+          "Find the word yes.",
+          "yes",
+          "yet",
+          "yak",
+          "y-e-s says yes."
+        ],
+        [
+          "Find the word pet.",
+          "pet",
+          "pot",
+          "pit",
+          "p-e-t says pet."
+        ],
+        [
+          "Find the word let.",
+          "let",
+          "lot",
+          "lit",
+          "l-e-t says let."
+        ],
+        [
+          "Find the word den.",
+          "den",
+          "din",
+          "pen",
+          "d-e-n says den."
+        ],
+        [
+          "Find the word fed.",
+          "fed",
+          "fad",
+          "bed",
+          "f-e-d says fed."
+        ],
+        [
+          "Find the word beg.",
+          "beg",
+          "bag",
+          "bug",
+          "b-e-g says beg."
+        ]
+      ]
+    }
+  },
+  "emoji": "notes",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word hen.",
+    "answer_en": "hen",
+    "why_en": "h-e-n says hen."
+  },
+  "text": {
+    "en": {
+      "title": "Reading words with e, as in hen",
+      "teach": "e as in hen: h-e-n says hen. Say each sound, then put them together.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "pr-blends-r",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 18,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "animal-frog",
+      "notes",
+      "notes",
+      "animal-crab",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes",
+      "notes"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word frog.",
+          "frog",
+          "fog",
+          "from",
+          "f-r-o-g says frog."
+        ],
+        [
+          "Find the word brick.",
+          "brick",
+          "trick",
+          "kick",
+          "b-r-i-c-k says brick."
+        ],
+        [
+          "Find the word bring.",
+          "bring",
+          "ring",
+          "string",
+          "b-r-i-n-g says bring."
+        ],
+        [
+          "Find the word crab.",
+          "crab",
+          "cab",
+          "grab",
+          "c-r-a-b says crab."
+        ],
+        [
+          "Find the word crop.",
+          "crop",
+          "cop",
+          "drop",
+          "c-r-o-p says crop."
+        ],
+        [
+          "Find the word drum.",
+          "drum",
+          "rum",
+          "plum",
+          "d-r-u-m says drum."
+        ],
+        [
+          "Find the word drip.",
+          "drip",
+          "dip",
+          "trip",
+          "d-r-i-p says drip."
+        ],
+        [
+          "Find the word dress.",
+          "dress",
+          "press",
+          "mess",
+          "d-r-e-s-s says dress."
+        ],
+        [
+          "Find the word from.",
+          "from",
+          "form",
+          "prom",
+          "f-r-o-m says from."
+        ],
+        [
+          "Find the word grass.",
+          "grass",
+          "glass",
+          "gas",
+          "g-r-a-s-s says grass."
+        ],
+        [
+          "Find the word grin.",
+          "grin",
+          "grip",
+          "bin",
+          "g-r-i-n says grin."
+        ],
+        [
+          "Find the word green.",
+          "green",
+          "queen",
+          "grin",
+          "g-r-e-e-n says green."
+        ],
+        [
+          "Find the word press.",
+          "press",
+          "dress",
+          "pass",
+          "p-r-e-s-s says press."
+        ],
+        [
+          "Find the word pram.",
+          "pram",
+          "ram",
+          "tram",
+          "p-r-a-m says pram."
+        ],
+        [
+          "Find the word tree.",
+          "tree",
+          "free",
+          "three",
+          "t-r-e-e says tree."
+        ],
+        [
+          "Find the word trip.",
+          "trip",
+          "tip",
+          "drip",
+          "t-r-i-p says trip."
+        ],
+        [
+          "Find the word truck.",
+          "truck",
+          "duck",
+          "trick",
+          "t-r-u-c-k says truck."
+        ],
+        [
+          "Find the word train.",
+          "train",
+          "rain",
+          "drain",
+          "t-r-a-i-n says train."
+        ],
+        [
+          "Find the word brush.",
+          "brush",
+          "rush",
+          "crush",
+          "b-r-u-s-h says brush."
+        ],
+        [
+          "Find the word crown.",
+          "crown",
+          "clown",
+          "brown",
+          "c-r-o-w-n says crown."
+        ]
+      ]
+    }
+  },
+  "emoji": "notes",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word frog.",
+    "answer_en": "frog",
+    "why_en": "f-r-o-g says frog."
+  },
+  "text": {
+    "en": {
+      "title": "Two sounds together: br, dr, tr",
+      "teach": "Some words start with a sound and an r that slide together: t-r-e-e says tree, f-r-o-g says frog.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

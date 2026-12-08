@@ -1,0 +1,194 @@
+{
+  "id": "pr-number-words",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 27,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus",
+      "abacus"
+    ],
+    "bank": {
+      "en": [
+        [
+          "How do you write 1 in words?",
+          "one",
+          "won",
+          "own",
+          "1 is written one."
+        ],
+        [
+          "How do you write 2 in words?",
+          "two",
+          "too",
+          "tow",
+          "2 is written two."
+        ],
+        [
+          "How do you write 3 in words?",
+          "three",
+          "tree",
+          "there",
+          "3 is written three."
+        ],
+        [
+          "How do you write 4 in words?",
+          "four",
+          "for",
+          "fore",
+          "4 is written four."
+        ],
+        [
+          "How do you write 5 in words?",
+          "five",
+          "fife",
+          "fiv",
+          "5 is written five."
+        ],
+        [
+          "How do you write 6 in words?",
+          "six",
+          "siks",
+          "sixx",
+          "6 is written six."
+        ],
+        [
+          "How do you write 7 in words?",
+          "seven",
+          "sevan",
+          "saven",
+          "7 is written seven."
+        ],
+        [
+          "How do you write 8 in words?",
+          "eight",
+          "ate",
+          "eigth",
+          "8 is written eight."
+        ],
+        [
+          "How do you write 9 in words?",
+          "nine",
+          "nien",
+          "nin",
+          "9 is written nine."
+        ],
+        [
+          "How do you write 10 in words?",
+          "ten",
+          "tin",
+          "tenn",
+          "10 is written ten."
+        ],
+        [
+          "How do you write 11 in words?",
+          "eleven",
+          "elevan",
+          "eleben",
+          "11 is written eleven."
+        ],
+        [
+          "How do you write 12 in words?",
+          "twelve",
+          "twelf",
+          "twelv",
+          "12 is written twelve."
+        ],
+        [
+          "How do you write 13 in words?",
+          "thirteen",
+          "thirty",
+          "therteen",
+          "13 is written thirteen."
+        ],
+        [
+          "How do you write 14 in words?",
+          "fourteen",
+          "forty",
+          "forteen",
+          "14 is written fourteen."
+        ],
+        [
+          "How do you write 15 in words?",
+          "fifteen",
+          "fifty",
+          "fiveteen",
+          "15 is written fifteen."
+        ],
+        [
+          "How do you write 16 in words?",
+          "sixteen",
+          "sixty",
+          "sixten",
+          "16 is written sixteen."
+        ],
+        [
+          "How do you write 17 in words?",
+          "seventeen",
+          "seventy",
+          "seventen",
+          "17 is written seventeen."
+        ],
+        [
+          "How do you write 18 in words?",
+          "eighteen",
+          "eighty",
+          "eightteen",
+          "18 is written eighteen."
+        ],
+        [
+          "How do you write 19 in words?",
+          "nineteen",
+          "ninety",
+          "nineten",
+          "19 is written nineteen."
+        ],
+        [
+          "How do you write 20 in words?",
+          "twenty",
+          "twelve",
+          "twenti",
+          "20 is written twenty."
+        ]
+      ]
+    }
+  },
+  "emoji": "abacus",
+  "example": {
+    "i": 0,
+    "q_en": "How do you write 1 in words?",
+    "answer_en": "one",
+    "why_en": "1 is written one."
+  },
+  "text": {
+    "en": {
+      "title": "Spell the numbers one to twenty",
+      "teach": "Numbers have words too: 3 is three, 13 is thirteen, 20 is twenty.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

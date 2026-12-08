@@ -1,0 +1,243 @@
+{
+  "id": "pr-big-letters",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 1,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "fruit-apple",
+      "bus",
+      "cake",
+      "deer",
+      "animal-elephant",
+      "animal-frog",
+      "fruit-grapes",
+      "house",
+      "animal-lady-beetle",
+      "letters",
+      "key",
+      "animal-lion",
+      "fruit-mango",
+      "letters",
+      "animal-octopus",
+      "animal-parrot",
+      "letters",
+      "animal-rabbit",
+      "sun",
+      "animal-tiger",
+      "umbrella",
+      "minibus",
+      "fruit-watermelon",
+      "gift",
+      "letters",
+      "animal-zebra"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the big letter A.",
+          "A",
+          "H",
+          "V",
+          "This is big A, the letter at the start of apple."
+        ],
+        [
+          "Find the big letter B.",
+          "B",
+          "D",
+          "P",
+          "This is big B, the letter at the start of bus."
+        ],
+        [
+          "Find the big letter C.",
+          "C",
+          "G",
+          "O",
+          "This is big C, the letter at the start of cake."
+        ],
+        [
+          "Find the big letter D.",
+          "D",
+          "B",
+          "O",
+          "This is big D, the letter at the start of deer."
+        ],
+        [
+          "Find the big letter E.",
+          "E",
+          "F",
+          "B",
+          "This is big E, the letter at the start of elephant."
+        ],
+        [
+          "Find the big letter F.",
+          "F",
+          "E",
+          "P",
+          "This is big F, the letter at the start of frog."
+        ],
+        [
+          "Find the big letter G.",
+          "G",
+          "C",
+          "Q",
+          "This is big G, the letter at the start of grapes."
+        ],
+        [
+          "Find the big letter H.",
+          "H",
+          "A",
+          "N",
+          "This is big H, the letter at the start of house."
+        ],
+        [
+          "Find the big letter I.",
+          "I",
+          "L",
+          "T",
+          "This is big I, the letter at the start of insect."
+        ],
+        [
+          "Find the big letter J.",
+          "J",
+          "L",
+          "U",
+          "This is big J, the letter at the start of jam."
+        ],
+        [
+          "Find the big letter K.",
+          "K",
+          "X",
+          "R",
+          "This is big K, the letter at the start of key."
+        ],
+        [
+          "Find the big letter L.",
+          "L",
+          "I",
+          "J",
+          "This is big L, the letter at the start of lion."
+        ],
+        [
+          "Find the big letter M.",
+          "M",
+          "N",
+          "W",
+          "This is big M, the letter at the start of mango."
+        ],
+        [
+          "Find the big letter N.",
+          "N",
+          "M",
+          "H",
+          "This is big N, the letter at the start of nest."
+        ],
+        [
+          "Find the big letter O.",
+          "O",
+          "Q",
+          "C",
+          "This is big O, the letter at the start of octopus."
+        ],
+        [
+          "Find the big letter P.",
+          "P",
+          "R",
+          "B",
+          "This is big P, the letter at the start of parrot."
+        ],
+        [
+          "Find the big letter Q.",
+          "Q",
+          "O",
+          "G",
+          "This is big Q, the letter at the start of queen."
+        ],
+        [
+          "Find the big letter R.",
+          "R",
+          "P",
+          "K",
+          "This is big R, the letter at the start of rabbit."
+        ],
+        [
+          "Find the big letter S.",
+          "S",
+          "Z",
+          "C",
+          "This is big S, the letter at the start of sun."
+        ],
+        [
+          "Find the big letter T.",
+          "T",
+          "I",
+          "F",
+          "This is big T, the letter at the start of tiger."
+        ],
+        [
+          "Find the big letter U.",
+          "U",
+          "V",
+          "J",
+          "This is big U, the letter at the start of umbrella."
+        ],
+        [
+          "Find the big letter V.",
+          "V",
+          "U",
+          "Y",
+          "This is big V, the letter at the start of van."
+        ],
+        [
+          "Find the big letter W.",
+          "W",
+          "M",
+          "V",
+          "This is big W, the letter at the start of watermelon."
+        ],
+        [
+          "Find the big letter X.",
+          "X",
+          "K",
+          "Y",
+          "This is big X, the letter at the end of box."
+        ],
+        [
+          "Find the big letter Y.",
+          "Y",
+          "V",
+          "X",
+          "This is big Y, the letter at the start of yam."
+        ],
+        [
+          "Find the big letter Z.",
+          "Z",
+          "S",
+          "N",
+          "This is big Z, the letter at the start of zebra."
+        ]
+      ]
+    }
+  },
+  "emoji": "letters",
+  "example": {
+    "i": 0,
+    "q_en": "Find the big letter A.",
+    "answer_en": "A",
+    "why_en": "This is big A, the letter at the start of apple."
+  },
+  "text": {
+    "en": {
+      "title": "Big letters A to Z",
+      "teach": "Every letter has a big shape and a small shape. Big letters are called capital letters: A, B, C.",
+      "prompt": "Listen, then tap the big letter you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

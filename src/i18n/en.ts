@@ -60,7 +60,7 @@ export const en = {
     parents: 'Settings',
     backupDue: 'Grown-ups: it is time to save a backup (in Settings).',
     choose: 'Choose a skill',
-    subjects: { numbers: 'Maths', words: 'English', patterns: 'Patterns', science: 'Science', french: 'French', verbal: 'Verbal reasoning', quantitative: 'Quantitative reasoning', qualitative: 'Qualitative reasoning' },
+    subjects: { numbers: 'Maths', words: 'English', primer: 'Primer', patterns: 'Patterns', science: 'Science', french: 'French', verbal: 'Verbal reasoning', quantitative: 'Quantitative reasoning', qualitative: 'Qualitative reasoning' },
     level: (n: number) => `Level ${n}`,
     who: 'Who is learning?',
     yourSkill: 'Your skill',

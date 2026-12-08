@@ -1,0 +1,195 @@
+{
+  "id": "pr-ee-ea",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 23,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling",
+      "seedling"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word sheep.",
+          "sheep",
+          "sleep",
+          "shop",
+          "s-h-e-e-p says sheep."
+        ],
+        [
+          "Find the word feet.",
+          "feet",
+          "feed",
+          "fat",
+          "f-e-e-t says feet."
+        ],
+        [
+          "Find the word seed.",
+          "seed",
+          "seen",
+          "sad",
+          "s-e-e-d says seed."
+        ],
+        [
+          "Find the word sleep.",
+          "sleep",
+          "sweep",
+          "slip",
+          "s-l-e-e-p says sleep."
+        ],
+        [
+          "Find the word jeep.",
+          "jeep",
+          "deep",
+          "jump",
+          "j-e-e-p says jeep."
+        ],
+        [
+          "Find the word queen.",
+          "queen",
+          "green",
+          "quick",
+          "q-u-e-e-n says queen."
+        ],
+        [
+          "Find the word beef.",
+          "beef",
+          "beep",
+          "leaf",
+          "b-e-e-f says beef."
+        ],
+        [
+          "Find the word keep.",
+          "keep",
+          "kept",
+          "deep",
+          "k-e-e-p says keep."
+        ],
+        [
+          "Find the word deep.",
+          "deep",
+          "dip",
+          "peep",
+          "d-e-e-p says deep."
+        ],
+        [
+          "Find the word eat.",
+          "eat",
+          "at",
+          "ear",
+          "e-a-t says eat."
+        ],
+        [
+          "Find the word leaf.",
+          "leaf",
+          "loaf",
+          "leap",
+          "l-e-a-f says leaf."
+        ],
+        [
+          "Find the word bead.",
+          "bead",
+          "bed",
+          "beak",
+          "b-e-a-d says bead."
+        ],
+        [
+          "Find the word team.",
+          "team",
+          "tram",
+          "steam",
+          "t-e-a-m says team."
+        ],
+        [
+          "Find the word seat.",
+          "seat",
+          "set",
+          "sweat",
+          "s-e-a-t says seat."
+        ],
+        [
+          "Find the word peach.",
+          "peach",
+          "pinch",
+          "beach",
+          "p-e-a-c-h says peach."
+        ],
+        [
+          "Find the word dream.",
+          "dream",
+          "drum",
+          "cream",
+          "d-r-e-a-m says dream."
+        ],
+        [
+          "Find the word clean.",
+          "clean",
+          "clan",
+          "cream",
+          "c-l-e-a-n says clean."
+        ],
+        [
+          "Find the word meal.",
+          "meal",
+          "mill",
+          "seal",
+          "m-e-a-l says meal."
+        ],
+        [
+          "Find the word leap.",
+          "leap",
+          "lap",
+          "heap",
+          "l-e-a-p says leap."
+        ],
+        [
+          "Find the word heat.",
+          "heat",
+          "hot",
+          "beat",
+          "h-e-a-t says heat."
+        ]
+      ]
+    }
+  },
+  "emoji": "seedling",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word sheep.",
+    "answer_en": "sheep",
+    "why_en": "s-h-e-e-p says sheep."
+  },
+  "text": {
+    "en": {
+      "title": "ee and ea",
+      "teach": "ee and ea both say the long e sound: ee as in sheep, ea as in leaf.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

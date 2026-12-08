@@ -11,7 +11,7 @@ the change.
   listen; the youngest may not read a full sentence yet, so everything a young child must understand is a picture,
   a number line, or read aloud. **The child chooses which skill to learn** (owner's decision, 27 Oct 2026): first
   a subject, then a skill in teaching order. Nothing is locked. The Learn tab then shows **only the chosen skill**,
-  with "Choose another skill" next to it, so the child isn't faced with a page of 512 skills.
+  with "Choose another skill" next to it, so the child isn't faced with a page of 544 skills.
 - **The parent:** wants ten calm minutes of real practice, and to see afterwards what was hard. They aren't a
   teacher, and they don't want to configure much.
 
@@ -92,7 +92,7 @@ If this table can't be acted out with a child and a sheet of paper, the app shou
 Version 1 started with twelve (count to 5 and 10, one more, one less, add and take away within 5 and 10, which is
 bigger, first sounds, "a" or "an", rhyming pictures). The owner then asked for the original's other skills, rebuilt in
 this format (57). Then the owner asked for science, French and more English, and for ages 4 to 12 with 300
-questions per subject and age range: **512 in all** (with the three reasoning subjects; 16 skills of its own per subject for every age range, owner's request, Nov 2026). Each age range's skills run from easiest to hardest, and its questions are its own: a made-fresh skill always goes past the numbers of the easier skill before it (params.above) or leaves out the questions an easier skill already asks (params.avoid), and no written question is in two skills (ages.test.ts checks both), from Cambridge Primary early years to about Stage 7.
+questions per subject and age range: **512 in all** (with the three reasoning subjects; 16 skills of its own per subject for every age range, owner's request, Nov 2026). In Dec 2026 the owner asked for a Primer subject like the Queen Primer used in Nigeria: 32 more skills, 16 for ages 4–5 and 16 for ages 6–7 only, written in our own words rather than copied (544 in all). Each age range's skills run from easiest to hardest, and its questions are its own: a made-fresh skill always goes past the numbers of the easier skill before it (params.above) or leaves out the questions an easier skill already asks (params.avoid), and no written question is in two skills (ages.test.ts checks both), from Cambridge Primary early years to about Stage 7.
 
 - **Maths (32):** counting, adding and taking away up to 1000, tens and ones, times tables, time, place value,
   rounding, dividing, multiplying, fractions, percentages, order of operations, square numbers.
@@ -105,6 +105,10 @@ questions per subject and age range: **512 in all** (with the three reasoning su
   ecosystems (10–12).
 - **Verbal, quantitative and qualitative reasoning (in English; owner's request, Nov 2026):** 16 skills per
   age range in each, all made fresh each time (src/skills/reasoning.ts), every answer checked by the content test.
+- **Primer (32, in English, ages 4–7 only):** reading in small steps, in the spirit of the primers Nigerian nursery
+  schools use, in our own words with Nigerian names, food and places: big and small letters, the alphabet, two- and
+  three-letter words, short vowels, key words, blends, sh, ch and th, the magic e, vowel teams, clapping syllables,
+  silent letters, capital letters and full stops, and short stories to read and answer (`scripts/make-primer.py`).
 - **French (40, taught in English):** 10 per age range, from greetings, colours and numbers (4–5) to the near future,
   the passé composé, reflexive verbs, negation and reading short sentences (10–12). *Changed by the owner's decision
   (27 Oct 2026): French was taught in French; it is now taught in English with French answers.*

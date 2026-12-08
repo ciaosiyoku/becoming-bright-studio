@@ -1,0 +1,195 @@
+{
+  "id": "pr-key-words",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 15,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook",
+      "openbook"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word the.",
+          "the",
+          "then",
+          "she",
+          "the is a word we read a lot: “The cat sat on the mat.”"
+        ],
+        [
+          "Find the word and.",
+          "and",
+          "an",
+          "end",
+          "and is a word we read a lot: “Ada and Tunde play.”"
+        ],
+        [
+          "Find the word you.",
+          "you",
+          "your",
+          "yes",
+          "you is a word we read a lot: “Can you see me?”"
+        ],
+        [
+          "Find the word see.",
+          "see",
+          "seed",
+          "she",
+          "see is a word we read a lot: “I can see a bird.”"
+        ],
+        [
+          "Find the word for.",
+          "for",
+          "far",
+          "fur",
+          "for is a word we read a lot: “This gift is for you.”"
+        ],
+        [
+          "Find the word was.",
+          "was",
+          "saw",
+          "has",
+          "was is a word we read a lot: “It was hot today.”"
+        ],
+        [
+          "Find the word said.",
+          "said",
+          "sad",
+          "sand",
+          "said is a word we read a lot: “Mum said yes.”"
+        ],
+        [
+          "Find the word they.",
+          "they",
+          "then",
+          "the",
+          "they is a word we read a lot: “They go to school.”"
+        ],
+        [
+          "Find the word are.",
+          "are",
+          "art",
+          "ear",
+          "are is a word we read a lot: “We are happy.”"
+        ],
+        [
+          "Find the word she.",
+          "she",
+          "he",
+          "see",
+          "she is a word we read a lot: “She has a red bag.”"
+        ],
+        [
+          "Find the word like.",
+          "like",
+          "lake",
+          "look",
+          "like is a word we read a lot: “I like rice.”"
+        ],
+        [
+          "Find the word come.",
+          "come",
+          "came",
+          "some",
+          "come is a word we read a lot: “Come and eat.”"
+        ],
+        [
+          "Find the word here.",
+          "here",
+          "her",
+          "there",
+          "here is a word we read a lot: “Here is my book.”"
+        ],
+        [
+          "Find the word look.",
+          "look",
+          "lock",
+          "book",
+          "look is a word we read a lot: “Look at the moon.”"
+        ],
+        [
+          "Find the word have.",
+          "have",
+          "hive",
+          "gave",
+          "have is a word we read a lot: “I have a pen.”"
+        ],
+        [
+          "Find the word with.",
+          "with",
+          "will",
+          "wish",
+          "with is a word we read a lot: “Come with me.”"
+        ],
+        [
+          "Find the word this.",
+          "this",
+          "these",
+          "his",
+          "this is a word we read a lot: “This is my cup.”"
+        ],
+        [
+          "Find the word what.",
+          "what",
+          "that",
+          "want",
+          "what is a word we read a lot: “What is your name?”"
+        ],
+        [
+          "Find the word all.",
+          "all",
+          "ball",
+          "ill",
+          "all is a word we read a lot: “We all sing.”"
+        ],
+        [
+          "Find the word went.",
+          "went",
+          "want",
+          "wet",
+          "went is a word we read a lot: “We went to the market.”"
+        ]
+      ]
+    }
+  },
+  "emoji": "openbook",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word the.",
+    "answer_en": "the",
+    "why_en": "the is a word we read a lot: “The cat sat on the mat.”"
+  },
+  "text": {
+    "en": {
+      "title": "Words we read a lot",
+      "teach": "Some words come again and again: the, and, said, was. Learn them by heart, and reading gets quick.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

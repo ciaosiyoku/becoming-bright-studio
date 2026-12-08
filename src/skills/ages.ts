@@ -1,4 +1,4 @@
-import type { SkillMeta } from './types'
+import type { SkillMeta, Subject } from './types'
 
 // Age ranges: the parent gives each child an age (4 to 12), and the child chooses among the skills of their range.
 // A skill belongs to the ranges in its JSON "ages", or else to the range of its school stage.
@@ -22,6 +22,9 @@ export function bandOf(age: number): AgeBand {
 
 /** The range of a school stage (Cambridge Primary: 0 = before Stage 1, up to 7 = a stretch past 6). */
 const bandOfStage = (stage: number): AgeBand => (stage <= 0 ? '4-5' : stage <= 2 ? '6-7' : stage <= 4 ? '8-9' : '10-12')
+
+/** The ranges a subject has skills for: every range, but the Primer (first reading) is for ages 4 to 7 only. */
+export const subjectBands = (subject: Subject): AgeBand[] => (subject === 'primer' ? ['4-5', '6-7'] : AGE_BANDS)
 
 /** The ranges a skill is for. */
 export const skillBands = (def: SkillMeta): AgeBand[] => (def.ages?.length ? def.ages : [bandOfStage(def.stage)])

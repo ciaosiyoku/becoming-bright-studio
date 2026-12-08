@@ -1,0 +1,194 @@
+{
+  "id": "pr-silent-letters",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 29,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which letter do we not hear in knee?",
+          "k",
+          "n",
+          "e",
+          "In knee, we write the k but do not say it."
+        ],
+        [
+          "Which letter do we not hear in knot?",
+          "k",
+          "n",
+          "t",
+          "In knot, we write the k but do not say it."
+        ],
+        [
+          "Which letter do we not hear in knife?",
+          "k",
+          "n",
+          "f",
+          "In knife, we write the k but do not say it."
+        ],
+        [
+          "Which letter do we not hear in knock?",
+          "k",
+          "n",
+          "o",
+          "In knock, we write the k but do not say it."
+        ],
+        [
+          "Which letter do we not hear in lamb?",
+          "b",
+          "l",
+          "m",
+          "In lamb, we write the b but do not say it."
+        ],
+        [
+          "Which letter do we not hear in thumb?",
+          "b",
+          "m",
+          "u",
+          "In thumb, we write the b but do not say it."
+        ],
+        [
+          "Which letter do we not hear in comb?",
+          "b",
+          "c",
+          "m",
+          "In comb, we write the b but do not say it."
+        ],
+        [
+          "Which letter do we not hear in climb?",
+          "b",
+          "c",
+          "m",
+          "In climb, we write the b but do not say it."
+        ],
+        [
+          "Which letter do we not hear in write?",
+          "w",
+          "r",
+          "t",
+          "In write, we write the w but do not say it."
+        ],
+        [
+          "Which letter do we not hear in wrist?",
+          "w",
+          "r",
+          "s",
+          "In wrist, we write the w but do not say it."
+        ],
+        [
+          "Which letter do we not hear in wrong?",
+          "w",
+          "r",
+          "o",
+          "In wrong, we write the w but do not say it."
+        ],
+        [
+          "Which letter do we not hear in wrap?",
+          "w",
+          "r",
+          "p",
+          "In wrap, we write the w but do not say it."
+        ],
+        [
+          "Which letter do we not hear in sign?",
+          "g",
+          "s",
+          "n",
+          "In sign, we write the g but do not say it."
+        ],
+        [
+          "Which letter do we not hear in ghost?",
+          "h",
+          "g",
+          "s",
+          "In ghost, we write the h but do not say it."
+        ],
+        [
+          "Which letter do we not hear in castle?",
+          "t",
+          "c",
+          "s",
+          "In castle, we write the t but do not say it."
+        ],
+        [
+          "Which letter do we not hear in listen?",
+          "t",
+          "l",
+          "s",
+          "In listen, we write the t but do not say it."
+        ],
+        [
+          "Which letter do we not hear in whistle?",
+          "t",
+          "s",
+          "l",
+          "In whistle, we write the t but do not say it."
+        ],
+        [
+          "Which letter do we not hear in half?",
+          "l",
+          "h",
+          "f",
+          "In half, we write the l but do not say it."
+        ],
+        [
+          "Which letter do we not hear in talk?",
+          "l",
+          "t",
+          "k",
+          "In talk, we write the l but do not say it."
+        ],
+        [
+          "Which letter do we not hear in island?",
+          "s",
+          "l",
+          "d",
+          "In island, we write the s but do not say it."
+        ]
+      ]
+    }
+  },
+  "emoji": "speech",
+  "example": {
+    "i": 0,
+    "q_en": "Which letter do we not hear in knee?",
+    "answer_en": "k",
+    "why_en": "In knee, we write the k but do not say it."
+  },
+  "text": {
+    "en": {
+      "title": "Letters we do not hear",
+      "teach": "Some letters are written but not said: the k in knee, the b in lamb, the w in write.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

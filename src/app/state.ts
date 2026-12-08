@@ -117,8 +117,8 @@ export interface AppState {
 export const MAX_MISSES = 300
 export const COLOURS = ['#5b6cf0', '#e2557e', '#178c84', '#e08a1e', '#8b5cf6', '#22a06b'] as const
 
-/** Maths and English always open; patterns, science, French and the three reasoning subjects opened by passing lessons first. */
-export const defaultSubjects = (): Record<Subject, Access> => ({ numbers: 'open', words: 'open', patterns: 'earn', science: 'earn', french: 'earn', verbal: 'earn', quantitative: 'earn', qualitative: 'earn' })
+/** Maths, English and the Primer always open; patterns, science, French and the three reasoning subjects opened by passing lessons first. */
+export const defaultSubjects = (): Record<Subject, Access> => ({ numbers: 'open', words: 'open', primer: 'open', patterns: 'earn', science: 'earn', french: 'earn', verbal: 'earn', quantitative: 'earn', qualitative: 'earn' })
 
 export const emptyFamily = (): Family => ({ pin: null, recovery: null, recoveryEmail: null, secretWord: null, pinLock: { wrong: 0, until: 0 }, access: defaultAccess(), subjects: defaultSubjects(), rewards: { minutesPerLesson: 10, maxPerDay: 45, lessonsToOpen: 2, checks: 10 }, voice: 'female', sounds: true, cheers: true, motion: 'lively' })
 

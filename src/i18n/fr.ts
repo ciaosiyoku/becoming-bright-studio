@@ -62,7 +62,7 @@ export const fr: Strings = {
     parents: 'Réglages',
     backupDue: 'Adultes : il est temps de faire une sauvegarde.',
     choose: 'Choisis une compétence',
-    subjects: { numbers: 'Maths', words: 'Anglais', patterns: 'Suites', science: 'Sciences', french: 'Français', verbal: 'Raisonnement verbal', quantitative: 'Raisonnement numérique', qualitative: 'Raisonnement qualitatif' },
+    subjects: { numbers: 'Maths', words: 'Anglais', primer: 'Abécédaire', patterns: 'Suites', science: 'Sciences', french: 'Français', verbal: 'Raisonnement verbal', quantitative: 'Raisonnement numérique', qualitative: 'Raisonnement qualitatif' },
     level: (n: number) => `Niveau ${n}`,
     who: 'Qui apprend ?',
     yourSkill: 'Ta compétence',

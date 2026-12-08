@@ -1,0 +1,195 @@
+{
+  "id": "pr-short-o",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 11,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "scroll",
+      "scroll",
+      "fog",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "gift",
+      "animal-fox",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll",
+      "scroll"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word dog.",
+          "dog",
+          "dig",
+          "log",
+          "d-o-g says dog."
+        ],
+        [
+          "Find the word log.",
+          "log",
+          "leg",
+          "fog",
+          "l-o-g says log."
+        ],
+        [
+          "Find the word fog.",
+          "fog",
+          "fig",
+          "hog",
+          "f-o-g says fog."
+        ],
+        [
+          "Find the word hog.",
+          "hog",
+          "hug",
+          "dog",
+          "h-o-g says hog."
+        ],
+        [
+          "Find the word hot.",
+          "hot",
+          "hat",
+          "pot",
+          "h-o-t says hot."
+        ],
+        [
+          "Find the word pot.",
+          "pot",
+          "pit",
+          "dot",
+          "p-o-t says pot."
+        ],
+        [
+          "Find the word dot.",
+          "dot",
+          "dog",
+          "cot",
+          "d-o-t says dot."
+        ],
+        [
+          "Find the word cot.",
+          "cot",
+          "cat",
+          "hot",
+          "c-o-t says cot."
+        ],
+        [
+          "Find the word top.",
+          "top",
+          "tip",
+          "mop",
+          "t-o-p says top."
+        ],
+        [
+          "Find the word mop.",
+          "mop",
+          "map",
+          "hop",
+          "m-o-p says mop."
+        ],
+        [
+          "Find the word hop.",
+          "hop",
+          "hip",
+          "pop",
+          "h-o-p says hop."
+        ],
+        [
+          "Find the word pop.",
+          "pop",
+          "pup",
+          "top",
+          "p-o-p says pop."
+        ],
+        [
+          "Find the word box.",
+          "box",
+          "fox",
+          "bog",
+          "b-o-x says box."
+        ],
+        [
+          "Find the word fox.",
+          "fox",
+          "fix",
+          "box",
+          "f-o-x says fox."
+        ],
+        [
+          "Find the word rod.",
+          "rod",
+          "red",
+          "nod",
+          "r-o-d says rod."
+        ],
+        [
+          "Find the word nod.",
+          "nod",
+          "not",
+          "rod",
+          "n-o-d says nod."
+        ],
+        [
+          "Find the word job.",
+          "job",
+          "jab",
+          "rob",
+          "j-o-b says job."
+        ],
+        [
+          "Find the word rob.",
+          "rob",
+          "rub",
+          "sob",
+          "r-o-b says rob."
+        ],
+        [
+          "Find the word sob.",
+          "sob",
+          "sub",
+          "rob",
+          "s-o-b says sob."
+        ],
+        [
+          "Find the word rot.",
+          "rot",
+          "rat",
+          "not",
+          "r-o-t says rot."
+        ]
+      ]
+    }
+  },
+  "emoji": "scroll",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word dog.",
+    "answer_en": "dog",
+    "why_en": "d-o-g says dog."
+  },
+  "text": {
+    "en": {
+      "title": "Reading words with o, as in dog",
+      "teach": "o as in dog: d-o-g says dog. Say each sound, then put them together.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

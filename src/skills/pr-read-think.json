@@ -1,0 +1,194 @@
+{
+  "id": "pr-read-think",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 32,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books",
+      "books"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Ada’s mum gave her money for bread. On the way, Ada saw her friend crying, because she had dropped her lunch. Ada shared her bread with her. How did Ada help her friend?",
+          "She shared her bread.",
+          "She bought a toy.",
+          "She went home.",
+          "Ada shared her bread with her friend."
+        ],
+        [
+          "Musa practised reading every night. At first it was hard. After many weeks, he could read a whole book. How did Musa get better at reading?",
+          "He practised every night.",
+          "He stopped reading.",
+          "He watched TV.",
+          "Musa practised every night, so he got better."
+        ],
+        [
+          "The sky grew dark and the wind blew hard. Mum quickly took the clothes off the line. A few minutes later, it began to rain. Why did Mum take the clothes in?",
+          "Rain was coming.",
+          "The clothes were dirty.",
+          "It was bedtime.",
+          "The dark sky and strong wind showed that rain was coming."
+        ],
+        [
+          "Tunde forgot his water bottle. At break time he was very thirsty. Chidi gave him some water. How did Tunde feel at break time?",
+          "thirsty",
+          "sleepy",
+          "angry",
+          "It says he was very thirsty."
+        ],
+        [
+          "Kemi planted beans in two pots. She watered one pot every day. She forgot the other pot. Only the watered beans grew. Why did only one pot of beans grow?",
+          "It got water.",
+          "It was bigger.",
+          "It was red.",
+          "Plants need water, and only one pot got water."
+        ],
+        [
+          "First, Bisi washed her hands. Next, she ate her rice. Last, she washed her plate. What did Bisi do first?",
+          "She washed her hands.",
+          "She ate her rice.",
+          "She washed her plate.",
+          "First, Bisi washed her hands."
+        ],
+        [
+          "Emeka saw an old man drop his bag. Oranges rolled everywhere. Emeka picked them all up. The man smiled and said thank you. How did the man feel?",
+          "thankful",
+          "angry",
+          "scared",
+          "He smiled and said thank you."
+        ],
+        [
+          "The class had a race. Funmi ran fast but fell down. She got up and kept running. She came third. What did Funmi do after she fell?",
+          "She kept running.",
+          "She stopped.",
+          "She went home.",
+          "She got up and kept running."
+        ],
+        [
+          "The light went off at night. Dad lit a lantern. We sat together and told stories. Why did Dad light a lantern?",
+          "The light went off.",
+          "It was morning.",
+          "He was cold.",
+          "The light went off, so they needed a lantern to see."
+        ],
+        [
+          "Ngozi’s goat was missing. She looked in the farm and by the river. At last she found it eating grass behind the house. Where was the goat?",
+          "behind the house",
+          "by the river",
+          "in the farm",
+          "She found it behind the house."
+        ],
+        [
+          "Uche wanted a bicycle. He saved his money for many months. At last he had enough to buy one. How did Uche get his bicycle?",
+          "He saved his money.",
+          "He found it.",
+          "He borrowed one.",
+          "He saved for many months, then bought it."
+        ],
+        [
+          "It was Aisha’s birthday. Her friends came with gifts. They ate cake and danced. Why did her friends come?",
+          "for her birthday",
+          "to do homework",
+          "to play football",
+          "It was Aisha’s birthday."
+        ],
+        [
+          "The baby was crying. Tobi sang a soft song. The baby smiled and fell asleep. What made the baby stop crying?",
+          "Tobi’s song",
+          "a bottle of milk",
+          "a new toy",
+          "Tobi sang, and the baby smiled and slept."
+        ],
+        [
+          "Bola left her shoes outside. In the night it rained. In the morning, her shoes were wet. Why were her shoes wet?",
+          "They were out in the rain.",
+          "She washed them.",
+          "She walked in a river.",
+          "She left them outside, and it rained."
+        ],
+        [
+          "Grandpa told us a story about a clever tortoise. The tortoise tricked all the birds. We laughed at the end. Who was the story about?",
+          "a clever tortoise",
+          "a big lion",
+          "a brave dog",
+          "The story was about a clever tortoise."
+        ],
+        [
+          "Seun’s team lost the match. He was sad. His coach said, “You played well. Try again next week.” How did Seun feel after the match?",
+          "sad",
+          "happy",
+          "sleepy",
+          "It says he was sad."
+        ],
+        [
+          "Before crossing the road, Dami stops. She looks left and right. When the road is clear, she crosses. What does Dami do before crossing?",
+          "She looks both ways.",
+          "She runs fast.",
+          "She closes her eyes.",
+          "She looks left and right first."
+        ],
+        [
+          "Mum made puff-puff. The kitchen smelt sweet. We waited for them to cool, then we ate them all. What did Mum make?",
+          "puff-puff",
+          "moi moi",
+          "jollof rice",
+          "Mum made puff-puff."
+        ],
+        [
+          "The teacher said, “Bring a leaf to school tomorrow.” Chidi picked a big green leaf from the mango tree. Where did Chidi get his leaf?",
+          "from the mango tree",
+          "from the market",
+          "from his teacher",
+          "He picked it from the mango tree."
+        ],
+        [
+          "Kemi’s pencil broke in the test. Her friend lent her one. After the test, Kemi gave it back and said thank you. What did Kemi do after the test?",
+          "She gave the pencil back.",
+          "She kept the pencil.",
+          "She broke the pencil.",
+          "Kemi gave it back and said thank you."
+        ]
+      ]
+    }
+  },
+  "emoji": "books",
+  "example": {
+    "i": 0,
+    "q_en": "Ada’s mum gave her money for bread. On the way, Ada saw her friend crying, because she had dropped her lunch. Ada shared her bread with her. How did Ada help her friend?",
+    "answer_en": "She shared her bread.",
+    "why_en": "Ada shared her bread with her friend."
+  },
+  "text": {
+    "en": {
+      "title": "Read and think",
+      "teach": "Read the whole story. Some answers are written in it; for others, think about why things happened.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

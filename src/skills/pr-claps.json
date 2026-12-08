@@ -1,0 +1,194 @@
+{
+  "id": "pr-claps",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 25,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "fruit-banana",
+      "sun",
+      "school",
+      "music",
+      "fruit-apple",
+      "music",
+      "music",
+      "fruit-mango",
+      "music",
+      "animal-rabbit",
+      "music",
+      "animal-elephant",
+      "umbrella",
+      "music",
+      "computer",
+      "animal-butterfly",
+      "fruit-watermelon",
+      "music",
+      "map",
+      "music"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Clap the word banana. How many claps?",
+          "3",
+          "2",
+          "4",
+          "ba, na, na: 3 claps."
+        ],
+        [
+          "Clap the word sun. How many claps?",
+          "1",
+          "2",
+          "3",
+          "Sun is one clap."
+        ],
+        [
+          "Clap the word school. How many claps?",
+          "1",
+          "2",
+          "3",
+          "School is one clap."
+        ],
+        [
+          "Clap the word bread. How many claps?",
+          "1",
+          "2",
+          "3",
+          "Bread is one clap."
+        ],
+        [
+          "Clap the word apple. How many claps?",
+          "2",
+          "1",
+          "3",
+          "ap, ple: 2 claps."
+        ],
+        [
+          "Clap the word table. How many claps?",
+          "2",
+          "1",
+          "3",
+          "ta, ble: 2 claps."
+        ],
+        [
+          "Clap the word pencil. How many claps?",
+          "2",
+          "1",
+          "3",
+          "pen, cil: 2 claps."
+        ],
+        [
+          "Clap the word mango. How many claps?",
+          "2",
+          "1",
+          "3",
+          "man, go: 2 claps."
+        ],
+        [
+          "Clap the word window. How many claps?",
+          "2",
+          "1",
+          "3",
+          "win, dow: 2 claps."
+        ],
+        [
+          "Clap the word rabbit. How many claps?",
+          "2",
+          "1",
+          "3",
+          "rab, bit: 2 claps."
+        ],
+        [
+          "Clap the word market. How many claps?",
+          "2",
+          "1",
+          "3",
+          "mar, ket: 2 claps."
+        ],
+        [
+          "Clap the word elephant. How many claps?",
+          "3",
+          "2",
+          "4",
+          "el, e, phant: 3 claps."
+        ],
+        [
+          "Clap the word umbrella. How many claps?",
+          "3",
+          "2",
+          "4",
+          "um, brel, la: 3 claps."
+        ],
+        [
+          "Clap the word tomato. How many claps?",
+          "3",
+          "2",
+          "4",
+          "to, ma, to: 3 claps."
+        ],
+        [
+          "Clap the word computer. How many claps?",
+          "3",
+          "2",
+          "4",
+          "com, pu, ter: 3 claps."
+        ],
+        [
+          "Clap the word butterfly. How many claps?",
+          "3",
+          "2",
+          "4",
+          "but, ter, fly: 3 claps."
+        ],
+        [
+          "Clap the word watermelon. How many claps?",
+          "4",
+          "3",
+          "5",
+          "wa, ter, mel, on: 4 claps."
+        ],
+        [
+          "Clap the word caterpillar. How many claps?",
+          "4",
+          "3",
+          "5",
+          "cat, er, pil, lar: 4 claps."
+        ],
+        [
+          "Clap the word Nigeria. How many claps?",
+          "4",
+          "3",
+          "5",
+          "Ni, ge, ri, a: 4 claps."
+        ],
+        [
+          "Clap the word alligator. How many claps?",
+          "4",
+          "3",
+          "5",
+          "al, li, ga, tor: 4 claps."
+        ]
+      ]
+    }
+  },
+  "emoji": "music",
+  "example": {
+    "i": 0,
+    "q_en": "Clap the word banana. How many claps?",
+    "answer_en": "3",
+    "why_en": "ba, na, na: 3 claps."
+  },
+  "text": {
+    "en": {
+      "title": "Clap the parts of a word",
+      "teach": "Clap as you say a word. Each clap is one part: ba, na, na. Banana has 3 claps.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

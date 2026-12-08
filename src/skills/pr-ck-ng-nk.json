@@ -1,0 +1,195 @@
+{
+  "id": "pr-ck-ng-nk",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 21,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "medal",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell",
+      "bell"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word duck.",
+          "duck",
+          "dock",
+          "luck",
+          "d-u-c-k says duck."
+        ],
+        [
+          "Find the word sock.",
+          "sock",
+          "sack",
+          "suck",
+          "s-o-c-k says sock."
+        ],
+        [
+          "Find the word kick.",
+          "kick",
+          "lick",
+          "kit",
+          "k-i-c-k says kick."
+        ],
+        [
+          "Find the word back.",
+          "back",
+          "bag",
+          "pack",
+          "b-a-c-k says back."
+        ],
+        [
+          "Find the word neck.",
+          "neck",
+          "deck",
+          "nick",
+          "n-e-c-k says neck."
+        ],
+        [
+          "Find the word rock.",
+          "rock",
+          "rack",
+          "sock",
+          "r-o-c-k says rock."
+        ],
+        [
+          "Find the word lock.",
+          "lock",
+          "look",
+          "luck",
+          "l-o-c-k says lock."
+        ],
+        [
+          "Find the word ring.",
+          "ring",
+          "rung",
+          "sing",
+          "r-i-n-g says ring."
+        ],
+        [
+          "Find the word sing.",
+          "sing",
+          "sang",
+          "sink",
+          "s-i-n-g says sing."
+        ],
+        [
+          "Find the word king.",
+          "king",
+          "kin",
+          "wing",
+          "k-i-n-g says king."
+        ],
+        [
+          "Find the word wing.",
+          "wing",
+          "win",
+          "wink",
+          "w-i-n-g says wing."
+        ],
+        [
+          "Find the word long.",
+          "long",
+          "lung",
+          "song",
+          "l-o-n-g says long."
+        ],
+        [
+          "Find the word song.",
+          "song",
+          "sang",
+          "sung",
+          "s-o-n-g says song."
+        ],
+        [
+          "Find the word bang.",
+          "bang",
+          "band",
+          "bank",
+          "b-a-n-g says bang."
+        ],
+        [
+          "Find the word think.",
+          "think",
+          "thing",
+          "thick",
+          "t-h-i-n-k says think."
+        ],
+        [
+          "Find the word sink.",
+          "sink",
+          "sing",
+          "pink",
+          "s-i-n-k says sink."
+        ],
+        [
+          "Find the word drink.",
+          "drink",
+          "drank",
+          "brink",
+          "d-r-i-n-k says drink."
+        ],
+        [
+          "Find the word pack.",
+          "pack",
+          "peck",
+          "back",
+          "p-a-c-k says pack."
+        ],
+        [
+          "Find the word thank.",
+          "thank",
+          "think",
+          "tank",
+          "t-h-a-n-k says thank."
+        ],
+        [
+          "Find the word sank.",
+          "sank",
+          "sunk",
+          "sack",
+          "s-a-n-k says sank."
+        ]
+      ]
+    }
+  },
+  "emoji": "bell",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word duck.",
+    "answer_en": "duck",
+    "why_en": "d-u-c-k says duck."
+  },
+  "text": {
+    "en": {
+      "title": "Word endings: ck, ng, nk",
+      "teach": "Listen to the end of a word: duck ends with ck, ring ends with ng, pink ends with nk.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

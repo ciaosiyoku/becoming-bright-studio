@@ -1,0 +1,194 @@
+{
+  "id": "pr-magic-e",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 22,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles",
+      "sparkles"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Add an e to cap. What new word do you get?",
+          "cape",
+          "cap",
+          "cope",
+          "The e at the end makes the a say its name: cap becomes cape."
+        ],
+        [
+          "Add an e to tap. What new word do you get?",
+          "tape",
+          "tap",
+          "tip",
+          "The e at the end makes the a say its name: tap becomes tape."
+        ],
+        [
+          "Add an e to hat. What new word do you get?",
+          "hate",
+          "hat",
+          "hot",
+          "The e at the end makes the a say its name: hat becomes hate."
+        ],
+        [
+          "Add an e to mad. What new word do you get?",
+          "made",
+          "mad",
+          "mud",
+          "The e at the end makes the a say its name: mad becomes made."
+        ],
+        [
+          "Add an e to can. What new word do you get?",
+          "cane",
+          "can",
+          "cone",
+          "The e at the end makes the a say its name: can becomes cane."
+        ],
+        [
+          "Add an e to man. What new word do you get?",
+          "mane",
+          "man",
+          "mine",
+          "The e at the end makes the a say its name: man becomes mane."
+        ],
+        [
+          "Add an e to pin. What new word do you get?",
+          "pine",
+          "pin",
+          "pane",
+          "The e at the end makes the i say its name: pin becomes pine."
+        ],
+        [
+          "Add an e to kit. What new word do you get?",
+          "kite",
+          "kit",
+          "kid",
+          "The e at the end makes the i say its name: kit becomes kite."
+        ],
+        [
+          "Add an e to bit. What new word do you get?",
+          "bite",
+          "bit",
+          "bet",
+          "The e at the end makes the i say its name: bit becomes bite."
+        ],
+        [
+          "Add an e to fin. What new word do you get?",
+          "fine",
+          "fin",
+          "fan",
+          "The e at the end makes the i say its name: fin becomes fine."
+        ],
+        [
+          "Add an e to rid. What new word do you get?",
+          "ride",
+          "rid",
+          "rod",
+          "The e at the end makes the i say its name: rid becomes ride."
+        ],
+        [
+          "Add an e to hid. What new word do you get?",
+          "hide",
+          "hid",
+          "had",
+          "The e at the end makes the i say its name: hid becomes hide."
+        ],
+        [
+          "Add an e to dim. What new word do you get?",
+          "dime",
+          "dim",
+          "dome",
+          "The e at the end makes the i say its name: dim becomes dime."
+        ],
+        [
+          "Add an e to hop. What new word do you get?",
+          "hope",
+          "hop",
+          "hip",
+          "The e at the end makes the o say its name: hop becomes hope."
+        ],
+        [
+          "Add an e to not. What new word do you get?",
+          "note",
+          "not",
+          "net",
+          "The e at the end makes the o say its name: not becomes note."
+        ],
+        [
+          "Add an e to rob. What new word do you get?",
+          "robe",
+          "rob",
+          "rib",
+          "The e at the end makes the o say its name: rob becomes robe."
+        ],
+        [
+          "Add an e to cub. What new word do you get?",
+          "cube",
+          "cub",
+          "cab",
+          "The e at the end makes the u say its name: cub becomes cube."
+        ],
+        [
+          "Add an e to tub. What new word do you get?",
+          "tube",
+          "tub",
+          "tab",
+          "The e at the end makes the u say its name: tub becomes tube."
+        ],
+        [
+          "Add an e to cut. What new word do you get?",
+          "cute",
+          "cut",
+          "cot",
+          "The e at the end makes the u say its name: cut becomes cute."
+        ],
+        [
+          "Add an e to us. What new word do you get?",
+          "use",
+          "us",
+          "up",
+          "The e at the end makes the u say its name: us becomes use."
+        ]
+      ]
+    }
+  },
+  "emoji": "sparkles",
+  "example": {
+    "i": 0,
+    "q_en": "Add an e to cap. What new word do you get?",
+    "answer_en": "cape",
+    "why_en": "The e at the end makes the a say its name: cap becomes cape."
+  },
+  "text": {
+    "en": {
+      "title": "The magic e",
+      "teach": "An e at the end of a word makes the vowel say its name: cap becomes cape, pin becomes pine.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

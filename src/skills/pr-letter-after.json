@@ -1,0 +1,234 @@
+{
+  "id": "pr-letter-after",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 4,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which letter comes after a?",
+          "b",
+          "c",
+          "d",
+          "a, b: b comes straight after a."
+        ],
+        [
+          "Which letter comes after b?",
+          "c",
+          "a",
+          "e",
+          "b, c: c comes straight after b."
+        ],
+        [
+          "Which letter comes after c?",
+          "d",
+          "b",
+          "f",
+          "c, d: d comes straight after c."
+        ],
+        [
+          "Which letter comes after d?",
+          "e",
+          "c",
+          "g",
+          "d, e: e comes straight after d."
+        ],
+        [
+          "Which letter comes after e?",
+          "f",
+          "d",
+          "h",
+          "e, f: f comes straight after e."
+        ],
+        [
+          "Which letter comes after f?",
+          "g",
+          "e",
+          "i",
+          "f, g: g comes straight after f."
+        ],
+        [
+          "Which letter comes after g?",
+          "h",
+          "f",
+          "j",
+          "g, h: h comes straight after g."
+        ],
+        [
+          "Which letter comes after h?",
+          "i",
+          "g",
+          "k",
+          "h, i: i comes straight after h."
+        ],
+        [
+          "Which letter comes after i?",
+          "j",
+          "h",
+          "l",
+          "i, j: j comes straight after i."
+        ],
+        [
+          "Which letter comes after j?",
+          "k",
+          "i",
+          "m",
+          "j, k: k comes straight after j."
+        ],
+        [
+          "Which letter comes after k?",
+          "l",
+          "j",
+          "n",
+          "k, l: l comes straight after k."
+        ],
+        [
+          "Which letter comes after l?",
+          "m",
+          "k",
+          "o",
+          "l, m: m comes straight after l."
+        ],
+        [
+          "Which letter comes after m?",
+          "n",
+          "l",
+          "p",
+          "m, n: n comes straight after m."
+        ],
+        [
+          "Which letter comes after n?",
+          "o",
+          "m",
+          "q",
+          "n, o: o comes straight after n."
+        ],
+        [
+          "Which letter comes after o?",
+          "p",
+          "n",
+          "r",
+          "o, p: p comes straight after o."
+        ],
+        [
+          "Which letter comes after p?",
+          "q",
+          "o",
+          "s",
+          "p, q: q comes straight after p."
+        ],
+        [
+          "Which letter comes after q?",
+          "r",
+          "p",
+          "t",
+          "q, r: r comes straight after q."
+        ],
+        [
+          "Which letter comes after r?",
+          "s",
+          "q",
+          "u",
+          "r, s: s comes straight after r."
+        ],
+        [
+          "Which letter comes after s?",
+          "t",
+          "r",
+          "v",
+          "s, t: t comes straight after s."
+        ],
+        [
+          "Which letter comes after t?",
+          "u",
+          "s",
+          "w",
+          "t, u: u comes straight after t."
+        ],
+        [
+          "Which letter comes after u?",
+          "v",
+          "t",
+          "x",
+          "u, v: v comes straight after u."
+        ],
+        [
+          "Which letter comes after v?",
+          "w",
+          "u",
+          "y",
+          "v, w: w comes straight after v."
+        ],
+        [
+          "Which letter comes after w?",
+          "x",
+          "v",
+          "z",
+          "w, x: x comes straight after w."
+        ],
+        [
+          "Which letter comes after x?",
+          "y",
+          "w",
+          "v",
+          "x, y: y comes straight after x."
+        ],
+        [
+          "Which letter comes after y?",
+          "z",
+          "x",
+          "w",
+          "y, z: z comes straight after y."
+        ]
+      ]
+    }
+  },
+  "emoji": "scroll",
+  "example": {
+    "i": 0,
+    "q_en": "Which letter comes after a?",
+    "answer_en": "b",
+    "why_en": "a, b: b comes straight after a."
+  },
+  "text": {
+    "en": {
+      "title": "Which letter comes next?",
+      "teach": "Say the alphabet slowly: a, b, c, d. The letter after c is d.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

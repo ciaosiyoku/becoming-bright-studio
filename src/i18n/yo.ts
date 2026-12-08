@@ -63,7 +63,7 @@ export const yo: Strings = {
     parents: 'Ètò',
     backupDue: 'Àgbàlagbà: ó tó àkókò láti ṣe ẹ̀dà ìpamọ́.',
     choose: 'Yan ọgbọ́n kan',
-    subjects: { numbers: 'Ìṣirò', words: 'Èdè Gẹ̀ẹ́sì', patterns: 'Àpẹẹrẹ', science: 'Sáyẹ́ǹsì', french: 'Èdè Faransé', verbal: 'Ìrònú ọ̀rọ̀', quantitative: 'Ìrònú nọ́ńbà', qualitative: 'Ìrònú àbùdá' },
+    subjects: { numbers: 'Ìṣirò', words: 'Èdè Gẹ̀ẹ́sì', primer: 'Ìwé kíkà àkọ́kọ́', patterns: 'Àpẹẹrẹ', science: 'Sáyẹ́ǹsì', french: 'Èdè Faransé', verbal: 'Ìrònú ọ̀rọ̀', quantitative: 'Ìrònú nọ́ńbà', qualitative: 'Ìrònú àbùdá' },
     level: (n: number) => `Ìpele ${n}`,
     who: 'Ta ló ń kẹ́kọ̀ọ́?',
     yourSkill: 'Ọgbọ́n rẹ',

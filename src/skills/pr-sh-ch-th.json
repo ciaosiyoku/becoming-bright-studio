@@ -1,0 +1,195 @@
+{
+  "id": "pr-sh-ch-th",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 2,
+  "ages": [
+    "6-7"
+  ],
+  "order": 20,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech",
+      "speech"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word ship.",
+          "ship",
+          "chip",
+          "sip",
+          "s-h-i-p says ship."
+        ],
+        [
+          "Find the word shop.",
+          "shop",
+          "chop",
+          "hop",
+          "s-h-o-p says shop."
+        ],
+        [
+          "Find the word shed.",
+          "shed",
+          "bed",
+          "sled",
+          "s-h-e-d says shed."
+        ],
+        [
+          "Find the word shell.",
+          "shell",
+          "sell",
+          "bell",
+          "s-h-e-l-l says shell."
+        ],
+        [
+          "Find the word fish.",
+          "fish",
+          "fist",
+          "dish",
+          "f-i-s-h says fish."
+        ],
+        [
+          "Find the word dish.",
+          "dish",
+          "fish",
+          "wish",
+          "d-i-s-h says dish."
+        ],
+        [
+          "Find the word wish.",
+          "wish",
+          "with",
+          "wash",
+          "w-i-s-h says wish."
+        ],
+        [
+          "Find the word chip.",
+          "chip",
+          "ship",
+          "tip",
+          "c-h-i-p says chip."
+        ],
+        [
+          "Find the word chin.",
+          "chin",
+          "shin",
+          "thin",
+          "c-h-i-n says chin."
+        ],
+        [
+          "Find the word chop.",
+          "chop",
+          "shop",
+          "top",
+          "c-h-o-p says chop."
+        ],
+        [
+          "Find the word much.",
+          "much",
+          "mush",
+          "such",
+          "m-u-c-h says much."
+        ],
+        [
+          "Find the word lunch.",
+          "lunch",
+          "bunch",
+          "lump",
+          "l-u-n-c-h says lunch."
+        ],
+        [
+          "Find the word chat.",
+          "chat",
+          "that",
+          "hat",
+          "c-h-a-t says chat."
+        ],
+        [
+          "Find the word thin.",
+          "thin",
+          "chin",
+          "tin",
+          "t-h-i-n says thin."
+        ],
+        [
+          "Find the word three.",
+          "three",
+          "tree",
+          "free",
+          "t-h-r-e-e says three."
+        ],
+        [
+          "Find the word bath.",
+          "bath",
+          "bat",
+          "path",
+          "b-a-t-h says bath."
+        ],
+        [
+          "Find the word moth.",
+          "moth",
+          "mop",
+          "math",
+          "m-o-t-h says moth."
+        ],
+        [
+          "Find the word teeth.",
+          "teeth",
+          "teach",
+          "tooth",
+          "t-e-e-t-h says teeth."
+        ],
+        [
+          "Find the word cheese.",
+          "cheese",
+          "these",
+          "chess",
+          "c-h-e-e-s-e says cheese."
+        ],
+        [
+          "Find the word shut.",
+          "shut",
+          "hut",
+          "shot",
+          "s-h-u-t says shut."
+        ]
+      ]
+    }
+  },
+  "emoji": "speech",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word ship.",
+    "answer_en": "ship",
+    "why_en": "s-h-i-p says ship."
+  },
+  "text": {
+    "en": {
+      "title": "sh, ch and th",
+      "teach": "Two letters can make one sound: sh as in ship, ch as in chip, th as in thin.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

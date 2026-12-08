@@ -1,0 +1,195 @@
+{
+  "id": "pr-ar-or-er",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 3,
+  "ages": [
+    "6-7"
+  ],
+  "order": 26,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "star",
+      "star",
+      "star",
+      "star",
+      "star",
+      "animal-shark",
+      "star",
+      "star",
+      "animal-horse",
+      "star",
+      "storm",
+      "star",
+      "star",
+      "star",
+      "girl",
+      "star",
+      "star",
+      "star",
+      "star",
+      "star"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Find the word car.",
+          "car",
+          "cat",
+          "core",
+          "c-a-r says car."
+        ],
+        [
+          "Find the word star.",
+          "star",
+          "stir",
+          "stay",
+          "s-t-a-r says star."
+        ],
+        [
+          "Find the word park.",
+          "park",
+          "perk",
+          "pack",
+          "p-a-r-k says park."
+        ],
+        [
+          "Find the word farm.",
+          "farm",
+          "firm",
+          "form",
+          "f-a-r-m says farm."
+        ],
+        [
+          "Find the word arm.",
+          "arm",
+          "am",
+          "harm",
+          "a-r-m says arm."
+        ],
+        [
+          "Find the word shark.",
+          "shark",
+          "share",
+          "short",
+          "s-h-a-r-k says shark."
+        ],
+        [
+          "Find the word card.",
+          "card",
+          "cord",
+          "cart",
+          "c-a-r-d says card."
+        ],
+        [
+          "Find the word fork.",
+          "fork",
+          "fort",
+          "park",
+          "f-o-r-k says fork."
+        ],
+        [
+          "Find the word horse.",
+          "horse",
+          "hose",
+          "house",
+          "h-o-r-s-e says horse."
+        ],
+        [
+          "Find the word corn.",
+          "corn",
+          "con",
+          "born",
+          "c-o-r-n says corn."
+        ],
+        [
+          "Find the word storm.",
+          "storm",
+          "stem",
+          "store",
+          "s-t-o-r-m says storm."
+        ],
+        [
+          "Find the word short.",
+          "short",
+          "shirt",
+          "shot",
+          "s-h-o-r-t says short."
+        ],
+        [
+          "Find the word sport.",
+          "sport",
+          "spot",
+          "short",
+          "s-p-o-r-t says sport."
+        ],
+        [
+          "Find the word bird.",
+          "bird",
+          "bid",
+          "bard",
+          "b-i-r-d says bird."
+        ],
+        [
+          "Find the word girl.",
+          "girl",
+          "grill",
+          "curl",
+          "g-i-r-l says girl."
+        ],
+        [
+          "Find the word her.",
+          "her",
+          "hen",
+          "here",
+          "h-e-r says her."
+        ],
+        [
+          "Find the word fern.",
+          "fern",
+          "fan",
+          "firm",
+          "f-e-r-n says fern."
+        ],
+        [
+          "Find the word turn.",
+          "turn",
+          "torn",
+          "tin",
+          "t-u-r-n says turn."
+        ],
+        [
+          "Find the word nurse.",
+          "nurse",
+          "nose",
+          "purse",
+          "n-u-r-s-e says nurse."
+        ],
+        [
+          "Find the word burn.",
+          "burn",
+          "barn",
+          "bun",
+          "b-u-r-n says burn."
+        ]
+      ]
+    }
+  },
+  "emoji": "star",
+  "example": {
+    "i": 0,
+    "q_en": "Find the word car.",
+    "answer_en": "car",
+    "why_en": "c-a-r says car."
+  },
+  "text": {
+    "en": {
+      "title": "ar, or, er, ir and ur",
+      "teach": "An r changes the sound before it: car, fork. er, ir and ur all sound the same: her, bird, turn.",
+      "prompt": "Listen, then tap the word you hear.",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

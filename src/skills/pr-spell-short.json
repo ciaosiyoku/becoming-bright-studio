@@ -1,0 +1,195 @@
+{
+  "id": "pr-spell-short",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 14,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo",
+      "memo"
+    ],
+    "bank": {
+      "en": [
+        [
+          "How do you spell cab?",
+          "c-a-b",
+          "c-e-b",
+          "c-o-b",
+          "cab is spelt c-a-b."
+        ],
+        [
+          "How do you spell nap?",
+          "n-a-p",
+          "n-e-p",
+          "n-o-p",
+          "nap is spelt n-a-p."
+        ],
+        [
+          "How do you spell lap?",
+          "l-a-p",
+          "l-e-p",
+          "l-o-p",
+          "lap is spelt l-a-p."
+        ],
+        [
+          "How do you spell wag?",
+          "w-a-g",
+          "w-e-g",
+          "w-o-g",
+          "wag is spelt w-a-g."
+        ],
+        [
+          "How do you spell gap?",
+          "g-a-p",
+          "g-e-p",
+          "g-o-p",
+          "gap is spelt g-a-p."
+        ],
+        [
+          "How do you spell ham?",
+          "h-a-m",
+          "h-e-m",
+          "h-o-m",
+          "ham is spelt h-a-m."
+        ],
+        [
+          "How do you spell met?",
+          "m-e-t",
+          "m-a-t",
+          "m-o-t",
+          "met is spelt m-e-t."
+        ],
+        [
+          "How do you spell bet?",
+          "b-e-t",
+          "b-a-t",
+          "b-o-t",
+          "bet is spelt b-e-t."
+        ],
+        [
+          "How do you spell kit?",
+          "k-i-t",
+          "k-a-t",
+          "k-o-t",
+          "kit is spelt k-i-t."
+        ],
+        [
+          "How do you spell bit?",
+          "b-i-t",
+          "b-a-t",
+          "b-o-t",
+          "bit is spelt b-i-t."
+        ],
+        [
+          "How do you spell rim?",
+          "r-i-m",
+          "r-a-m",
+          "r-o-m",
+          "rim is spelt r-i-m."
+        ],
+        [
+          "How do you spell pit?",
+          "p-i-t",
+          "p-a-t",
+          "p-o-t",
+          "pit is spelt p-i-t."
+        ],
+        [
+          "How do you spell lot?",
+          "l-o-t",
+          "l-a-t",
+          "l-i-t",
+          "lot is spelt l-o-t."
+        ],
+        [
+          "How do you spell not?",
+          "n-o-t",
+          "n-a-t",
+          "n-i-t",
+          "not is spelt n-o-t."
+        ],
+        [
+          "How do you spell tug?",
+          "t-u-g",
+          "t-a-g",
+          "t-i-g",
+          "tug is spelt t-u-g."
+        ],
+        [
+          "How do you spell dug?",
+          "d-u-g",
+          "d-a-g",
+          "d-i-g",
+          "dug is spelt d-u-g."
+        ],
+        [
+          "How do you spell sum?",
+          "s-u-m",
+          "s-a-m",
+          "s-i-m",
+          "sum is spelt s-u-m."
+        ],
+        [
+          "How do you spell mum?",
+          "m-u-m",
+          "m-a-m",
+          "m-i-m",
+          "mum is spelt m-u-m."
+        ],
+        [
+          "How do you spell pod?",
+          "p-o-d",
+          "p-a-d",
+          "p-i-d",
+          "pod is spelt p-o-d."
+        ],
+        [
+          "How do you spell fit?",
+          "f-i-t",
+          "f-a-t",
+          "f-o-t",
+          "fit is spelt f-i-t."
+        ]
+      ]
+    }
+  },
+  "emoji": "memo",
+  "example": {
+    "i": 0,
+    "q_en": "How do you spell cab?",
+    "answer_en": "c-a-b",
+    "why_en": "cab is spelt c-a-b."
+  },
+  "text": {
+    "en": {
+      "title": "Spell short words",
+      "teach": "To spell a word, say it slowly and write each sound: m-u-g.",
+      "prompt": "Listen. Which is the right spelling?",
+      "reason": "{why_en}",
+      "say": "{q_en}"
+    }
+  }
+}

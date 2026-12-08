@@ -1,0 +1,234 @@
+{
+  "id": "pr-letter-before",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 0,
+  "ages": [
+    "4-5"
+  ],
+  "order": 5,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters",
+      "letters"
+    ],
+    "bank": {
+      "en": [
+        [
+          "Which letter comes before b?",
+          "a",
+          "c",
+          "d",
+          "a, b: a comes just before b."
+        ],
+        [
+          "Which letter comes before c?",
+          "b",
+          "d",
+          "a",
+          "b, c: b comes just before c."
+        ],
+        [
+          "Which letter comes before d?",
+          "c",
+          "e",
+          "b",
+          "c, d: c comes just before d."
+        ],
+        [
+          "Which letter comes before e?",
+          "d",
+          "f",
+          "c",
+          "d, e: d comes just before e."
+        ],
+        [
+          "Which letter comes before f?",
+          "e",
+          "g",
+          "d",
+          "e, f: e comes just before f."
+        ],
+        [
+          "Which letter comes before g?",
+          "f",
+          "h",
+          "e",
+          "f, g: f comes just before g."
+        ],
+        [
+          "Which letter comes before h?",
+          "g",
+          "i",
+          "f",
+          "g, h: g comes just before h."
+        ],
+        [
+          "Which letter comes before i?",
+          "h",
+          "j",
+          "g",
+          "h, i: h comes just before i."
+        ],
+        [
+          "Which letter comes before j?",
+          "i",
+          "k",
+          "h",
+          "i, j: i comes just before j."
+        ],
+        [
+          "Which letter comes before k?",
+          "j",
+          "l",
+          "i",
+          "j, k: j comes just before k."
+        ],
+        [
+          "Which letter comes before l?",
+          "k",
+          "m",
+          "j",
+          "k, l: k comes just before l."
+        ],
+        [
+          "Which letter comes before m?",
+          "l",
+          "n",
+          "k",
+          "l, m: l comes just before m."
+        ],
+        [
+          "Which letter comes before n?",
+          "m",
+          "o",
+          "l",
+          "m, n: m comes just before n."
+        ],
+        [
+          "Which letter comes before o?",
+          "n",
+          "p",
+          "m",
+          "n, o: n comes just before o."
+        ],
+        [
+          "Which letter comes before p?",
+          "o",
+          "q",
+          "n",
+          "o, p: o comes just before p."
+        ],
+        [
+          "Which letter comes before q?",
+          "p",
+          "r",
+          "o",
+          "p, q: p comes just before q."
+        ],
+        [
+          "Which letter comes before r?",
+          "q",
+          "s",
+          "p",
+          "q, r: q comes just before r."
+        ],
+        [
+          "Which letter comes before s?",
+          "r",
+          "t",
+          "q",
+          "r, s: r comes just before s."
+        ],
+        [
+          "Which letter comes before t?",
+          "s",
+          "u",
+          "r",
+          "s, t: s comes just before t."
+        ],
+        [
+          "Which letter comes before u?",
+          "t",
+          "v",
+          "s",
+          "t, u: t comes just before u."
+        ],
+        [
+          "Which letter comes before v?",
+          "u",
+          "w",
+          "t",
+          "u, v: u comes just before v."
+        ],
+        [
+          "Which letter comes before w?",
+          "v",
+          "x",
+          "u",
+          "v, w: v comes just before w."
+        ],
+        [
+          "Which letter comes before x?",
+          "w",
+          "y",
+          "v",
+          "w, x: w comes just before x."
+        ],
+        [
+          "Which letter comes before y?",
+          "x",
+          "z",
+          "w",
+          "x, y: x comes just before y."
+        ],
+        [
+          "Which letter comes before z?",
+          "y",
+          "w",
+          "x",
+          "y, z: y comes just before z."
+        ]
+      ]
+    }
+  },
+  "emoji": "calendar",
+  "example": {
+    "i": 0,
+    "q_en": "Which letter comes before b?",
+    "answer_en": "a",
+    "why_en": "a, b: a comes just before b."
+  },
+  "text": {
+    "en": {
+      "title": "Which letter comes before?",
+      "teach": "Say the alphabet slowly: a, b, c, d. The letter before d is c.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}

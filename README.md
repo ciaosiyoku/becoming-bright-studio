@@ -38,15 +38,19 @@ Written down before any code in the [learning contract](docs/LEARNING-CONTRACT.m
 After every answer, the right one turns green and the reason stays on screen until the child taps **Next**, which
 unlocks after a moment. Nothing moves on by itself, so red never means "go faster".
 
-**512 skills for ages 4 to 12, and the child chooses.** A grown-up picks each child's month and year of birth from two lists; the app works out the age (it moves up by
+**544 skills for ages 4 to 12, and the child chooses.** A grown-up picks each child's month and year of birth from two lists; the app works out the age (it moves up by
 itself on the birthday month) and the child sees the skills for that age range (4–5, 6–7, 8–9 or 10–12) and only those, picks a subject, then a skill on that subject's path of
-stepping stones. **Continue** on the Learn tab goes straight back to the skill they were learning. Every subject has **at least 300 different questions per age range** and **16 skills of its own in every age range** (64 per subject, none shared between ranges), in order from easiest to hardest, and no age range asks a question a younger range already asks (tests check all of this).
+stepping stones. **Continue** on the Learn tab goes straight back to the skill they were learning. Every subject has **at least 300 different questions per age range** and **16 skills of its own in every age range** (64 per subject, none shared between ranges; the Primer is for ages 4 to 7 only, 16 in each of its two ranges), in order from easiest to hardest, and no age range asks a question a younger range already asks (tests check all of this).
 
 - **Maths (32):** counting; adding and taking away within 5, 10, 20, 100 and 1000; one more and one less; tens
   and ones; times tables; hours, minutes and seconds; place value; rounding; dividing; multiplying; fractions;
   percentages; order of operations; square numbers.
 - **English (47):** letters and first sounds up to idioms, the passive and Greek and
   Latin roots.
+- **Primer (32, in English, ages 4–7 only):** reading in small steps, in the spirit of the primers Nigerian nursery
+  schools use, in our own words with Nigerian names, food and places: big and small letters, the alphabet, two- and
+  three-letter words, short vowels, key words, blends, sh, ch and th, the magic e, vowel teams, clapping syllables,
+  silent letters, capital letters and full stops, and short stories to read and answer (`scripts/make-primer.py`).
 - **Patterns (37):** picture patterns and number sequences.
 - **Science (40, in every app language):** 10 per age range, from my body and the senses to body systems, evolution
   and circuits.

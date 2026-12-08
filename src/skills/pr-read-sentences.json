@@ -1,0 +1,194 @@
+{
+  "id": "pr-read-sentences",
+  "kind": "bank",
+  "subject": "primer",
+  "stage": 1,
+  "ages": [
+    "4-5"
+  ],
+  "order": 16,
+  "only": "en",
+  "params": {
+    "emojis": [
+      "openbook",
+      "openbook",
+      "gift",
+      "openbook",
+      "sun",
+      "openbook",
+      "chick",
+      "footprints",
+      "bus",
+      "openbook",
+      "fire",
+      "openbook",
+      "backpack",
+      "openbook",
+      "backpack",
+      "animal-mouse",
+      "openbook",
+      "openbook",
+      "chick",
+      "rain"
+    ],
+    "bank": {
+      "en": [
+        [
+          "The cat is on the mat. Where is the cat?",
+          "on the mat",
+          "in the box",
+          "under the bed",
+          "The sentence says: “The cat is on the mat.”"
+        ],
+        [
+          "Ada has a red hat. What colour is her hat?",
+          "red",
+          "blue",
+          "green",
+          "The sentence says: “Ada has a red hat.”"
+        ],
+        [
+          "The dog is in the box. Where is the dog?",
+          "in the box",
+          "on the bed",
+          "by the tree",
+          "The sentence says: “The dog is in the box.”"
+        ],
+        [
+          "Tunde has six eggs. How many eggs has he got?",
+          "six",
+          "two",
+          "ten",
+          "The sentence says: “Tunde has six eggs.”"
+        ],
+        [
+          "The sun is hot. What is hot?",
+          "the sun",
+          "the moon",
+          "the rain",
+          "The sentence says: “The sun is hot.”"
+        ],
+        [
+          "Mum got a big fish. What did Mum get?",
+          "a fish",
+          "a hen",
+          "a cup",
+          "The sentence says: “Mum got a big fish.”"
+        ],
+        [
+          "The hen sat on the nest. What sat on the nest?",
+          "the hen",
+          "the cat",
+          "the goat",
+          "The sentence says: “The hen sat on the nest.”"
+        ],
+        [
+          "Musa can run fast. What can Musa do?",
+          "run fast",
+          "swim",
+          "sing",
+          "The sentence says: “Musa can run fast.”"
+        ],
+        [
+          "The bus is red. What is red?",
+          "the bus",
+          "the cup",
+          "the door",
+          "The sentence says: “The bus is red.”"
+        ],
+        [
+          "Bisi has a pet goat. What pet does Bisi have?",
+          "a goat",
+          "a dog",
+          "a cat",
+          "The sentence says: “Bisi has a pet goat.”"
+        ],
+        [
+          "The pot is on the fire. Where is the pot?",
+          "on the fire",
+          "in the bag",
+          "on the bed",
+          "The sentence says: “The pot is on the fire.”"
+        ],
+        [
+          "Kemi has a cup of milk. What is in the cup?",
+          "milk",
+          "tea",
+          "juice",
+          "The sentence says: “Kemi has a cup of milk.”"
+        ],
+        [
+          "The bag is under the bed. Where is the bag?",
+          "under the bed",
+          "on the bed",
+          "in the bus",
+          "The sentence says: “The bag is under the bed.”"
+        ],
+        [
+          "Dad sat on a mat. Who sat on the mat?",
+          "Dad",
+          "Mum",
+          "Ada",
+          "The sentence says: “Dad sat on a mat.”"
+        ],
+        [
+          "Emeka put his pen in his bag. Where is the pen?",
+          "in his bag",
+          "on the desk",
+          "in the pot",
+          "The sentence says: “Emeka put his pen in his bag.”"
+        ],
+        [
+          "The rat ran to the hut. Where did the rat run?",
+          "to the hut",
+          "to the tree",
+          "to the bus",
+          "The sentence says: “The rat ran to the hut.”"
+        ],
+        [
+          "Ngozi has ten yams. How many yams has she got?",
+          "ten",
+          "six",
+          "five",
+          "The sentence says: “Ngozi has ten yams.”"
+        ],
+        [
+          "The fan is on. Is the fan on or off?",
+          "on",
+          "off",
+          "gone",
+          "The sentence says: “The fan is on.”"
+        ],
+        [
+          "Chidi fed the hen. What did Chidi feed?",
+          "the hen",
+          "the dog",
+          "the fish",
+          "The sentence says: “Chidi fed the hen.”"
+        ],
+        [
+          "It is wet. The rain is falling. What is falling?",
+          "the rain",
+          "the sun",
+          "the leaves",
+          "The sentence says: “It is wet. The rain is falling.”"
+        ]
+      ]
+    }
+  },
+  "emoji": "openbook",
+  "example": {
+    "i": 0,
+    "q_en": "The cat is on the mat. Where is the cat?",
+    "answer_en": "on the mat",
+    "why_en": "The sentence says: “The cat is on the mat.”"
+  },
+  "text": {
+    "en": {
+      "title": "Read a little sentence",
+      "teach": "Read the sentence, then answer. The answer is in the sentence.",
+      "prompt": "{q_en}",
+      "reason": "{why_en}"
+    }
+  }
+}
