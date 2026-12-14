@@ -28,7 +28,6 @@ const Radio = lazy(() => import('@/media/Radio').then((m) => ({ default: m.Radio
 const Fables = lazy(() => import('@/media/Fables').then((m) => ({ default: m.Fables })))
 const Stories = lazy(() => import('@/media/Stories').then((m) => ({ default: m.Stories })))
 const Videos = lazy(() => import('@/media/Videos').then((m) => ({ default: m.Videos })))
-const BoukiliCard = lazy(() => import('@/shared/Boukili').then((m) => ({ default: m.BoukiliCard })))
 
 /** One item full screen, with a back button; an "earn first" item shows the earned time left and closes when it runs out. */
 export function ItemScreen({ id, onClose }: { id: ItemId; onClose: () => void }) {
@@ -103,8 +102,6 @@ function Content({ id }: { id: ItemId }): ReactNode {
       return <Fables />
     case 'videos':
       return <Videos />
-    case 'boukili':
-      return <BoukiliCard />
     case 'places':
       return <Places />
     case 'whys':

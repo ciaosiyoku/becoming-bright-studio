@@ -21,7 +21,6 @@ export const ITEMS = {
   stories: { tab: 'media', emoji: 'openbook', access: 'open' },
   fables: { tab: 'media', emoji: 'scroll', access: 'open' },
   videos: { tab: 'media', emoji: 'tv', access: 'earn' },
-  boukili: { tab: 'media', emoji: 'books', access: 'open' },
   places: { tab: 'explore', emoji: 'map', access: 'open' },
   whys: { tab: 'explore', emoji: 'globe', access: 'open' },
   facts: { tab: 'explore', emoji: 'sparkles', access: 'open' },

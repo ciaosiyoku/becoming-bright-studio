@@ -1,7 +1,6 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { type CSSProperties, useEffect, useRef, useState } from 'react'
-import { accessOf, subjectState } from '@/app/access'
-import { ITEMS } from '@/app/items'
+import { subjectState } from '@/app/access'
 import { activeChild, ageOf, updateChild, isPerfect, lastShare } from '@/app/state'
 import { lastDays, streaks } from '@/app/streak'
 import { useToday } from '@/shared/useToday'
@@ -9,7 +8,6 @@ import { useStore } from '@/app/store'
 import { backupDue } from '@/data/backup'
 import { earnedIds, STICKERS, totalStars } from '@/app/stickers'
 import { useLang, useT } from '@/i18n'
-import { BoukiliCard } from '@/shared/Boukili'
 import { Emoji } from '@/shared/Emoji'
 import { bandLabel, bandOf, suitsAge } from '@/skills/ages'
 import { bySubject, skillById, SKILLS, skillText, SUBJECT_EMOJI, SUBJECTS } from '@/skills/index'
@@ -227,7 +225,6 @@ export function Home({ onLesson, onParent }: { onLesson: (skill: string) => void
             starsLabel={T.home.stars}
             onOpen={openSkill}
           />
-          {view.subject === 'french' && accessOf(state.family, 'boukili', ITEMS.boukili.access) !== 'off' && <BoukiliCard compact />}
         </section>
       )}
 
