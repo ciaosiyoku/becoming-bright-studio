@@ -245,3 +245,28 @@ button.big {
   animation: none !important;
   transition: none !important;
 }
+
+/* Boukili, a link to French picture books (shared/Boukili.tsx): in Listen and watch, and under the French skills. */
+.boukili {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  text-align: center;
+}
+.boukili.compact {
+  margin-top: 1rem;
+  background: var(--accent-soft);
+  box-shadow: none;
+}
+.boukili h2 {
+  margin: 0;
+}
+.boukili p {
+  margin: 0;
+  max-width: 36rem;
+}
+.boukili button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}

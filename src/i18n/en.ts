@@ -227,6 +227,7 @@ export const en = {
     places: 'Places of the world',
     whys: '500 Whys',
     facts: 'Did you know?',
+    boukili: 'Boukili (French)',
     sudoku: 'Mini sudoku',
     hanoi: 'Tower of Hanoi',
     sequence: 'Repeat the pattern',
@@ -245,6 +246,7 @@ export const en = {
     places: 'Famous places, country by country',
     whys: 'Why things happen around us',
     facts: 'Facts about the world',
+    boukili: 'Picture books in French',
     sudoku: 'Logic: each picture once in every row',
     hanoi: 'Planning ahead, step by step',
     sequence: 'Memory and attention',
@@ -301,6 +303,12 @@ export const en = {
     previous: 'Previous',
     next: 'Next',
     photo: (author: string, licence: string) => `Photo: ${author} · ${licence} · Wikimedia Commons`,
+  },
+  boukili: {
+    title: 'Read in French with Boukili',
+    text: 'Free picture books in French, read aloud by a narrator, with a little quiz after each book. Sorted by reading level, for ages 4 and up.',
+    grownUps: 'For grown-ups: Boukili is a free website from TFO, Ontario’s French-language educational broadcaster. It opens in a new tab, outside this app. Make a free parent account there first, then add your child.',
+    open: 'Open Boukili',
   },
   facts: {
     another: 'Another one',

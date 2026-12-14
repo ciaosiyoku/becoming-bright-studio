@@ -229,6 +229,7 @@ export const de: Strings = {
     places: 'Orte der Welt',
     whys: '500 Warums',
     facts: 'Wusstest du?',
+    boukili: 'Boukili (Französisch)',
     sudoku: 'Mini-Sudoku',
     hanoi: 'Türme von Hanoi',
     sequence: 'Muster nachmachen',
@@ -247,6 +248,7 @@ export const de: Strings = {
     places: 'Berühmte Orte, Land für Land',
     whys: 'Warum Dinge um uns herum passieren',
     facts: 'Wissenswertes über die Welt',
+    boukili: 'Bilderbücher auf Französisch',
     sudoku: 'Logik: jedes Bild einmal in jeder Reihe',
     hanoi: 'Vorausplanen, Schritt für Schritt',
     sequence: 'Gedächtnis und Aufmerksamkeit',
@@ -303,6 +305,12 @@ export const de: Strings = {
     previous: 'Zurück',
     next: 'Weiter',
     photo: (author: string, licence: string) => `Foto: ${author} · ${licence} · Wikimedia Commons`,
+  },
+  boukili: {
+    title: 'Auf Französisch lesen mit Boukili',
+    text: 'Kostenlose Bilderbücher auf Französisch, vorgelesen, mit einem kleinen Quiz nach jedem Buch. Nach Lesestufen sortiert, ab 4 Jahren.',
+    grownUps: 'Für Erwachsene: Boukili ist eine kostenlose Website von TFO, dem französischsprachigen Bildungssender aus Ontario. Sie öffnet sich in einem neuen Tab, außerhalb dieser App. Legt dort zuerst ein kostenloses Elternkonto an und fügt dann euer Kind hinzu.',
+    open: 'Boukili öffnen',
   },
   facts: {
     another: 'Noch eins',
