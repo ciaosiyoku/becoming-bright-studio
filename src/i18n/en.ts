@@ -307,8 +307,9 @@ export const en = {
   boukili: {
     title: 'Read in French with Boukili',
     text: 'Free picture books in French, read aloud by a narrator, with a little quiz after each book. Sorted by reading level, for ages 4 and up.',
-    grownUps: 'For grown-ups: Boukili is a free website from TFO, Ontario’s French-language educational broadcaster. It opens in a new tab, outside this app. Make a free parent account there first, then add your child.',
-    open: 'Open Boukili',
+    grownUps: 'For grown-ups: Boukili is a free website from TFO, Ontario’s French-language educational broadcaster, and it needs a sign-in. The first time, make a free account: choose “Je suis parent” (I am a parent), then add your child. After that, just sign in. It opens in a new tab, outside this app.',
+    signUp: 'Make a free account',
+    signIn: 'Sign in',
   },
   facts: {
     another: 'Another one',

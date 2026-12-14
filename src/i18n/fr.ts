@@ -309,8 +309,9 @@ export const fr: Strings = {
   boukili: {
     title: 'Lire en français avec Boukili',
     text: 'Des albums illustrés gratuits en français, lus à voix haute, avec un petit quiz après chaque livre. Classés par niveau de lecture, dès 4 ans.',
-    grownUps: 'Pour les adultes : Boukili est un site gratuit de TFO, le média éducatif francophone de l’Ontario. Il s’ouvre dans un nouvel onglet, en dehors de cette appli. Créez d’abord un compte parent gratuit, puis ajoutez votre enfant.',
-    open: 'Ouvrir Boukili',
+    grownUps: 'Pour les adultes : Boukili est un site gratuit de TFO, le média éducatif francophone de l’Ontario, et il faut se connecter. La première fois, créez un compte gratuit : choisissez « Je suis parent », puis ajoutez votre enfant. Ensuite, connectez-vous simplement. Il s’ouvre dans un nouvel onglet, en dehors de cette appli.',
+    signUp: 'Créer un compte gratuit',
+    signIn: 'Se connecter',
   },
   facts: {
     another: 'Encore un',

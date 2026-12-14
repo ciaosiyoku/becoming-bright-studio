@@ -309,8 +309,9 @@ export const de: Strings = {
   boukili: {
     title: 'Auf Französisch lesen mit Boukili',
     text: 'Kostenlose Bilderbücher auf Französisch, vorgelesen, mit einem kleinen Quiz nach jedem Buch. Nach Lesestufen sortiert, ab 4 Jahren.',
-    grownUps: 'Für Erwachsene: Boukili ist eine kostenlose Website von TFO, dem französischsprachigen Bildungssender aus Ontario. Sie öffnet sich in einem neuen Tab, außerhalb dieser App. Legt dort zuerst ein kostenloses Elternkonto an und fügt dann euer Kind hinzu.',
-    open: 'Boukili öffnen',
+    grownUps: 'Für Erwachsene: Boukili ist eine kostenlose Website von TFO, dem französischsprachigen Bildungssender aus Ontario, und braucht eine Anmeldung. Beim ersten Mal ein kostenloses Konto anlegen: „Je suis parent“ (Ich bin Elternteil) wählen, dann euer Kind hinzufügen. Danach einfach anmelden. Sie öffnet sich in einem neuen Tab, außerhalb dieser App.',
+    signUp: 'Kostenloses Konto anlegen',
+    signIn: 'Anmelden',
   },
   facts: {
     another: 'Noch eins',

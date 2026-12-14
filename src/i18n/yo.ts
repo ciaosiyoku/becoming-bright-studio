@@ -310,8 +310,9 @@ export const yo: Strings = {
   boukili: {
     title: 'Ka ìwé ní èdè Faransé pẹ̀lú Boukili',
     text: 'Ìwé àwòrán ọ̀fẹ́ ní èdè Faransé, tí wọ́n ń kà sókè, pẹ̀lú ìbéèrè kékeré lẹ́yìn ìwé kọ̀ọ̀kan. Fún ọmọ ọdún mẹ́rin sókè.',
-    grownUps: 'Fún àwọn àgbà: Boukili jẹ́ ojú-òpó ọ̀fẹ́ láti ọ̀dọ̀ TFO, ilé-iṣẹ́ ẹ̀kọ́ èdè Faransé ní Ontario. Yóò ṣí ní táàbù tuntun, lóde ìṣàfilọ́lẹ̀ yìí. Kọ́kọ́ ṣe àkọọ́lẹ̀ òbí ọ̀fẹ́ níbẹ̀, lẹ́yìn náà fi ọmọ rẹ kún un.',
-    open: 'Ṣí Boukili',
+    grownUps: 'Fún àwọn àgbà: Boukili jẹ́ ojú-òpó ọ̀fẹ́ láti ọ̀dọ̀ TFO, ilé-iṣẹ́ ẹ̀kọ́ èdè Faransé ní Ontario, ó sì nílò wíwọlé. Ní ìgbà àkọ́kọ́, ṣe àkọọ́lẹ̀ ọ̀fẹ́: yan “Je suis parent” (Òbí ni mí), lẹ́yìn náà fi ọmọ rẹ kún un. Lẹ́yìn ìyẹn, kàn wọlé. Yóò ṣí ní táàbù tuntun, lóde ìṣàfilọ́lẹ̀ yìí.',
+    signUp: 'Ṣe àkọọ́lẹ̀ ọ̀fẹ́',
+    signIn: 'Wọlé',
   },
   facts: {
     another: 'Òmíràn',
